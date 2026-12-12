@@ -64,21 +64,20 @@
 - P13: dense
 - P14: dense
 - P15: breathing
-- P16: dense
-- P17: breathing
-- P18: anchor
+- P16: breathing
+- P17: anchor
+- P18: dense
 - P19: dense
 - P20: dense
-- P21: dense
-- P22: breathing
+- P21: breathing
+- P22: dense
 - P23: dense
-- P24: dense
-- P25: anchor
+- P24: anchor
+- P25: dense
 - P26: dense
 - P27: dense
-- P28: dense
-- P29: anchor
-- P30: dense
+- P28: anchor
+- P29: dense
 
 ## pptx_structure
 - mode: flat

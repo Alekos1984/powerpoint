@@ -7,14 +7,14 @@
   <path id="ring-5" data-pptx-role="decoration" d="M830 720A450 450 0 0 1 1280 270" fill="none" stroke="#7FD6D6" stroke-width="2" stroke-opacity="0.5" />
   <path id="ring-6" data-pptx-role="decoration" d="M755 720A525 525 0 0 1 1280 195" fill="none" stroke="#F4F7FA" stroke-width="2" stroke-opacity="0.22" />
   <path id="ring-7" data-pptx-role="decoration" d="M680 720A600 600 0 0 1 1280 120" fill="none" stroke="#7FD6D6" stroke-width="2" stroke-opacity="0.35" />
-  <g id="chapter-title" data-pptx-bounds="78 173 625 299">
+  <g id="chapter-title" data-pptx-bounds="78 173 366 299">
     <text x="88" y="200" font-size="17" font-weight="bold" letter-spacing="3" fill="#FF9E80">PARTIE 2 SUR 4</text>
     <text x="88" y="300" font-size="72" font-weight="bold" fill="#FF9E80">2</text>
     <rect x="88" y="324" width="56" height="3" fill="#FF9E80" />
-    <text x="88" y="384" font-size="48" font-weight="bold" fill="#F4F7FA">Spécificités en EHPAD<tspan x="88" dy="58">et en liaison</tspan></text>
+    <text x="88" y="384" font-size="48" font-weight="bold" fill="#F4F7FA">Spécificités<tspan x="88" dy="58">en EHPAD</tspan></text>
   </g>
-  <g id="chapter-questions" data-pptx-bounds="78 488 462 157">
-    <text x="88" y="520" font-size="22"><tspan font-weight="bold" fill="#FF9E80">Liaison</tspan><tspan fill="#E1EBF4"> : le psychiatre dans les services</tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">EHPAD</tspan><tspan fill="#E1EBF4"> : les chiffres</tspan></tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">Concordance</tspan><tspan fill="#E1EBF4"> : le diagnostic est-il fiable ?</tspan></tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">Agitation</tspan><tspan fill="#E1EBF4"> et règles de prescription</tspan></tspan></text>
+  <g id="chapter-questions" data-pptx-bounds="78 488 500 157">
+    <text x="88" y="520" font-size="22"><tspan font-weight="bold" fill="#FF9E80">Liaison</tspan><tspan fill="#E1EBF4"> : le psychiatre en service de gériatrie</tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">EHPAD</tspan><tspan fill="#E1EBF4"> : les chiffres</tspan></tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">Concordance</tspan><tspan fill="#E1EBF4"> : thèse du Dr Cohen, 2018</tspan></tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">Prescription</tspan><tspan fill="#E1EBF4"> : six règles</tspan></tspan></text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32" fill="#C9D6E3" font-size="14">
     <text x="64" y="694">Psychiatrie du sujet âgé</text>

@@ -7,7 +7,7 @@
 | --- | --- |
 | Project Name | Psychiatrie du sujet âgé |
 | Canvas Format | PPT 16:9 (1280×720) |
-| Page Count | 30 |
+| Page Count | 29 |
 | Primary Language | fr-FR |
 | Target Audience | Médecins et psychologues, non spécialistes de gérontopsychiatrie |
 | Communication Intent | Enseigner : poser le cadre de la psychiatrie du sujet âgé, puis zoomer dans l'ordre sur l'EHPAD et la liaison, la dépression, la téléconsultation |
@@ -302,17 +302,7 @@
 - **Content**: Question : quel taux de concordance entre le diagnostic évoqué par le médecin demandeur et le diagnostic final du psychiatre en institution ? · Méthode : à compléter (population, période, critères) · Résultats : à compléter (taux de concordance, diagnostics les plus discordants) · repère : Hentsch 2004 a étudié ce point en liaison hospitalière
 - **Fact note**: les résultats de la thèse n'étaient pas dans les sources ; les champs restent vides et visibles (« à compléter »)
 
-#### Slide 16 - Agitation en institution
-
-- **Audience move**: réagit à l'agitation par un psychotrope → retient la démarche en quatre temps
-- **Relationships**: chiffres de fréquence → quatre étapes ordonnées de conduite
-- **Composition**: Colonne gauche : trois barres de pourcentage (80 %, 71 %, 60 %) ; colonne droite : démarche en quatre étapes numérotées.
-- **Title**: Agitation : chercher la cause avant de prescrire
-- **Core message**: L'agitation est fréquente ; 78 % reçoivent d'emblée un psychotrope, avec une iatrogénie importante.
-- **Content**: Enquête OCEAAN : 80 % modification du comportement verbal · 71 % agressivité verbale · 60 % agitation physique · 78 % ont reçu en première intention un traitement contre l'agitation · conséquences : iatrogénie, morbidité et mortalité en hausse · démarche : 1 chercher la cause (douleur, rétention, constipation, médicaments, confusion) 2 mesures non pharmacologiques 3 si nécessaire traitement court 4 réévaluer
-- **Visualization**: trois barres de pourcentage, géométrie pilotée par les valeurs, non native
-
-#### Slide 17 - Règles de prescription
+#### Slide 16 - Règles de prescription
 
 - **Audience move**: prescrit comme chez l'adulte → retient six règles simples
 - **Relationships**: six règles parallèles
@@ -323,7 +313,7 @@
 
 ### Part 3: Focus dépression du sujet âgé
 
-#### Slide 18 - Chapitre 3
+#### Slide 17 - Chapitre 3
 
 - **Audience move**: bascule vers la pathologie centrale du cours
 - **Relationships**: none
@@ -332,7 +322,7 @@
 - **Core message**: Fréquente, masquée, dangereuse, et accessible au traitement.
 - **Content**: Épidémiologie · masques · diagnostics différentiels · suicide · traitement
 
-#### Slide 19 - Une dépression sous-diagnostiquée
+#### Slide 18 - Une dépression sous-diagnostiquée
 
 - **Audience move**: pense que la dépression est rare après 65 ans → voit l'écart entre domicile et institution
 - **Relationships**: prévalence à domicile → prévalence en institution ; contraste avec la population adulte
@@ -342,7 +332,7 @@
 - **Content**: 65-75 ans : 2,9 % d'épisode dépressif caractérisé sur 12 mois en 2010 (4,7 % en 2005), Baromètre Santé · littérature : 4 à 13 % après 65 ans · en EHPAD : plus de 30 %, parfois plus de 40 % selon les études et les échelles · un résident sur cinq déclare une dépression (CARE-Institutions 2016) · repère tous âges : 15,6 % des 18-79 ans en 2024, présentation souvent atypique donc sous-diagnostic
 - **Data class**: faits sourcés Santé publique France, DREES, Vidal
 
-#### Slide 20 - Les masques de la dépression
+#### Slide 19 - Les masques de la dépression
 
 - **Audience move**: attend un patient triste → repère huit visages possibles
 - **Relationships**: huit présentations autour d'une dépression centrale ; les masques vont dans les deux sens
@@ -351,7 +341,7 @@
 - **Core message**: Hostile, délirante, hypocondriaque, démentielle, somatique, confusionnelle, anxieuse, conative : penser à la dépression d'abord.
 - **Content**: Hostile · délirante · hypocondriaque · démentielle (pseudo-démence) · somatique · confusionnelle · anxieuse · conative · message : les masques vont dans les deux sens, penser à la dépression ++
 
-#### Slide 21 - Diagnostics différentiels
+#### Slide 20 - Diagnostics différentiels
 
 - **Audience move**: confond dépression, démence et deuil → dispose de critères de tri
 - **Relationships**: contraste dépression et démence débutante, ligne par ligne ; deux autres diagnostics à toujours évoquer (deuil, cause somatique)
@@ -361,7 +351,7 @@
 - **Content**: Début : daté et plus rapide / insidieux · Plainte : le patient se plaint, souvent « je ne sais pas » / minimise, réponses approximatives · Réponse au traitement antidépresseur : amélioration cognitive possible / pas de récupération · Deuil : à distinguer d'un épisode caractérisé · Somatique : néoplasie, endocrinopathie
 - **Fact note**: critères cliniques classiques, présentés comme repères ; aucun chiffre
 
-#### Slide 22 - Le suicide
+#### Slide 21 - Le suicide
 
 - **Audience move**: sous-estime le risque → mesure le poids chez les hommes de 65 ans et plus
 - **Relationships**: chiffre national → facteurs de risque → situations de rupture
@@ -371,7 +361,7 @@
 - **Content**: 8 848 décès par suicide en 2023 en France, taux standardisé 13 pour 100 000 (Santé publique France) · hommes de 65 ans et plus : 37 pour 100 000 · une tentative pour quatre décès contre un pour deux cents chez l'adulte jeune (cours) · moyens violents, isolement, planification · facteurs de risque : dépression, désespoir, isolement, mauvaise condition physique, précarité · ruptures à risque : déménagement, deuil, entrée en établissement
 - **Data class**: faits sourcés Santé publique France (bilan 2024) et cours
 
-#### Slide 23 - Traiter la dépression
+#### Slide 22 - Traiter la dépression
 
 - **Audience move**: prescrit sans stratégie → suit un algorithme en cinq temps
 - **Relationships**: étapes ordonnées avec embranchement : évaluer → traiter → réévaluer à 4-6 semaines → échec ou gravité ; durée
@@ -381,7 +371,7 @@
 - **Content**: 1 Évaluer : suicide, cognition, somatique, médicaments · 2 Premier choix : ISRS (sertraline) ou mirtazapine, faible dose · 3 Réévaluer à 4-6 semaines · 4 Échec : optimiser, changer, potentialiser (lithium, lithémie 0,6-0,8 d'après le cours) · 5 Maintenir au moins 12 mois · gravité, risque suicidaire, symptômes psychotiques ou refus alimentaire : ECT · éviter benzodiazépines et hydroxyzine
 - **Fact note**: schéma de synthèse pédagogique, à valider par l'auteur avant diffusion
 
-#### Slide 24 - L'ECT chez le sujet âgé
+#### Slide 23 - L'ECT chez le sujet âgé
 
 - **Audience move**: perçoit l'ECT comme un dernier recours archaïque → voit qu'il est bien validé après 65 ans
 - **Relationships**: avantages ↔ limites, contraste ; contexte historique
@@ -392,7 +382,7 @@
 
 ### Part 4: Téléconsultation
 
-#### Slide 25 - Chapitre 4
+#### Slide 24 - Chapitre 4
 
 - **Audience move**: bascule vers l'organisation des soins à distance
 - **Relationships**: none
@@ -401,7 +391,7 @@
 - **Core message**: Un outil pour rapprocher la gérontopsychiatrie des lieux de vie.
 - **Content**: Cadre · indications · algorithme · conditions de réussite
 
-#### Slide 26 - Cadre et indications
+#### Slide 25 - Cadre et indications
 
 - **Audience move**: confond téléconsultation et téléexpertise → sait quand l'utiliser
 - **Relationships**: deux actes ; indications ↔ non-indications (contraste)
@@ -411,7 +401,7 @@
 - **Content**: Téléconsultation : acte à distance avec vidéotransmission (HAS 2019) · téléexpertise : avis sur dossier, sans vidéo · atout : les résidents fragiles consultent sans se déplacer, avec un accès plus rapide à un avis · Indications proposées : suivi d'une dépression stabilisée, ajustement ou réduction des psychotropes, avis sur agitation ou SPCD avec l'équipe, avant hospitalisation · Limites : urgence suicidaire, confusion aiguë, examen somatique nécessaire, surdité ou trouble majeur sans relais
 - **Fact note**: aucune liste officielle d'indications psychiatriques en EHPAD retrouvée ; indications proposées par le cours, à valider
 
-#### Slide 27 - Algorithme de décision
+#### Slide 26 - Algorithme de décision
 
 - **Audience move**: hésite → suit un arbre de décision en quatre questions
 - **Relationships**: arbre de décision : urgence → confusion → premier avis ou suivi → relais soignant présent
@@ -421,7 +411,7 @@
 - **Content**: Q1 Urgence vitale ou suicidaire ? oui : 15 ou urgences · Q2 Confusion aiguë suspectée ? oui : bilan somatique et présentiel · Q3 Suivi d'un patient connu ? oui : téléconsultation · non : premier avis en présentiel si possible ou téléconsultation assistée · Q4 Un soignant relais est-il présent ? non : organiser le relais
 - **Fact note**: arbre de synthèse pédagogique, pas une recommandation officielle
 
-#### Slide 28 - Conditions de réussite
+#### Slide 27 - Conditions de réussite
 
 - **Audience move**: pense la technique suffisante → retient les facteurs organisationnels
 - **Relationships**: facteurs de réussite ; deux exemples
@@ -432,7 +422,7 @@
 
 ### Part 5: Clôture
 
-#### Slide 29 - Ce qu'il faut retenir
+#### Slide 28 - Ce qu'il faut retenir
 
 - **Audience move**: dispersé → repart avec cinq messages
 - **Relationships**: cinq messages numérotés
@@ -442,7 +432,7 @@
 - **Content**: 1 Le trouble se cache : détecter est une mission · 2 L'institution change l'échelle · 3 Penser dépression d'abord · 4 Le risque suicidaire est élevé chez l'homme âgé · 5 Prescrire peu, réévaluer, et utiliser la téléconsultation avec un relais
 - **Closing impact**: takeaway = les cinq messages ; composition = fond encre, texte clair, cernes en filigrane.
 
-#### Slide 30 - Sources
+#### Slide 29 - Sources
 
 - **Audience move**: veut vérifier → trouve chaque source
 - **Relationships**: sources groupées par partie

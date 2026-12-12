@@ -2,7 +2,7 @@
   <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
   <g id="header" data-pptx-bounds="64 52 1152 94">
     <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">PARTIE 3 · CLINIQUE</text>
-    <text x="64" y="122" font-size="40" font-weight="bold" fill="#0B2545">La dépression se présente sous huit masques</text>
+    <text x="64" y="122" font-size="40" font-weight="bold" fill="#0B2545">Masques dépressifs du sujet âgé</text>
     <rect x="64" y="140" width="56" height="3" fill="#D63F1F"/>
     <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#C5D1DC" stroke-width="1"/>
   </g>
@@ -41,6 +41,6 @@
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
     <text x="64" y="694" font-size="14" fill="#52616F">Psychiatrie du sujet âgé · 3 Dépression</text>
     <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#D63F1F" stroke-width="1.5"/>
-    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#52616F">20</text>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#52616F">19</text>
   </g>
 </svg>
