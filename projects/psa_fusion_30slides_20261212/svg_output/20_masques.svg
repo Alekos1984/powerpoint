@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
   <g id="header" data-pptx-bounds="64 52 1152 94">
-    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 3 · CLINIQUE</text>
-    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">La dépression se présente sous huit masques</text>
-    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
-    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">PARTIE 3 · CLINIQUE</text>
+    <text x="64" y="122" font-size="40" font-weight="bold" fill="#0B2545">La dépression se présente sous huit masques</text>
+    <rect x="64" y="140" width="56" height="3" fill="#D63F1F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#C5D1DC" stroke-width="1"/>
   </g>
   <g id="masks" data-pptx-bounds="196 180 920 384">
-    <line x1="640" y1="372" x2="640" y2="212" stroke="#CFC5B0" stroke-width="2"/>
-    <line x1="640" y1="372" x2="902" y2="259" stroke="#CFC5B0" stroke-width="2"/>
-    <line x1="640" y1="372" x2="1010" y2="372" stroke="#CFC5B0" stroke-width="2"/>
-    <line x1="640" y1="372" x2="902" y2="485" stroke="#CFC5B0" stroke-width="2"/>
-    <line x1="640" y1="372" x2="640" y2="532" stroke="#CFC5B0" stroke-width="2"/>
-    <line x1="640" y1="372" x2="378" y2="485" stroke="#CFC5B0" stroke-width="2"/>
-    <line x1="640" y1="372" x2="270" y2="372" stroke="#CFC5B0" stroke-width="2"/>
-    <line x1="640" y1="372" x2="378" y2="259" stroke="#CFC5B0" stroke-width="2"/>
-    <circle cx="640" cy="372" r="74" fill="#A8431F"/>
-    <text x="640" y="380" font-size="22" font-weight="bold" text-anchor="middle" fill="#F6F1E7">Dépression</text>
-    <rect x="581" y="190" width="118" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="640" y="219" font-size="22" text-anchor="middle" fill="#1F3A4D">Hostile</text>
-    <rect x="832" y="237" width="139" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="902" y="266" font-size="22" text-anchor="middle" fill="#1F3A4D">Délirante</text>
-    <rect x="914" y="350" width="192" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="1010" y="379" font-size="22" text-anchor="middle" fill="#1F3A4D">Hypocondriaque</text>
-    <rect x="731" y="463" width="341" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="902" y="492" font-size="22" text-anchor="middle" fill="#1F3A4D">Démentielle (pseudo-démence)</text>
-    <rect x="570" y="510" width="139" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="640" y="539" font-size="22" text-anchor="middle" fill="#1F3A4D">Somatique</text>
-    <rect x="282" y="463" width="192" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="378" y="492" font-size="22" text-anchor="middle" fill="#1F3A4D">Confusionnelle</text>
-    <rect x="206" y="350" width="129" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="270" y="379" font-size="22" text-anchor="middle" fill="#1F3A4D">Anxieuse</text>
-    <rect x="314" y="237" width="129" height="44" rx="22" fill="#ECE4D2" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="378" y="266" font-size="22" text-anchor="middle" fill="#1F3A4D">Conative</text>
+    <line x1="640" y1="372" x2="640" y2="212" stroke="#C5D1DC" stroke-width="2"/>
+    <line x1="640" y1="372" x2="902" y2="259" stroke="#C5D1DC" stroke-width="2"/>
+    <line x1="640" y1="372" x2="1010" y2="372" stroke="#C5D1DC" stroke-width="2"/>
+    <line x1="640" y1="372" x2="902" y2="485" stroke="#C5D1DC" stroke-width="2"/>
+    <line x1="640" y1="372" x2="640" y2="532" stroke="#C5D1DC" stroke-width="2"/>
+    <line x1="640" y1="372" x2="378" y2="485" stroke="#C5D1DC" stroke-width="2"/>
+    <line x1="640" y1="372" x2="270" y2="372" stroke="#C5D1DC" stroke-width="2"/>
+    <line x1="640" y1="372" x2="378" y2="259" stroke="#C5D1DC" stroke-width="2"/>
+    <circle cx="640" cy="372" r="74" fill="#D63F1F"/>
+    <text x="640" y="380" font-size="22" font-weight="bold" text-anchor="middle" fill="#F4F7FA">Dépression</text>
+    <rect x="581" y="190" width="118" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="640" y="219" font-size="22" text-anchor="middle" fill="#0B2545">Hostile</text>
+    <rect x="832" y="237" width="139" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="902" y="266" font-size="22" text-anchor="middle" fill="#0B2545">Délirante</text>
+    <rect x="914" y="350" width="192" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="1010" y="379" font-size="22" text-anchor="middle" fill="#0B2545">Hypocondriaque</text>
+    <rect x="731" y="463" width="341" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="902" y="492" font-size="22" text-anchor="middle" fill="#0B2545">Démentielle (pseudo-démence)</text>
+    <rect x="570" y="510" width="139" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="640" y="539" font-size="22" text-anchor="middle" fill="#0B2545">Somatique</text>
+    <rect x="282" y="463" width="192" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="378" y="492" font-size="22" text-anchor="middle" fill="#0B2545">Confusionnelle</text>
+    <rect x="206" y="350" width="129" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="270" y="379" font-size="22" text-anchor="middle" fill="#0B2545">Anxieuse</text>
+    <rect x="314" y="237" width="129" height="44" rx="22" fill="#E1EBF4" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="378" y="266" font-size="22" text-anchor="middle" fill="#0B2545">Conative</text>
   </g>
   <g id="message" data-pptx-bounds="320 576 808 52">
-    <use data-icon="tabler-outline/bulb" x="330" y="586" width="32" height="32" fill="#A8431F"/>
-    <text x="374" y="610" font-size="22" font-weight="bold" fill="#1F3A4D">Les masques vont dans les deux sens : penser d'abord à la dépression.</text>
+    <use data-icon="tabler-outline/bulb" x="330" y="586" width="32" height="32" fill="#D63F1F"/>
+    <text x="374" y="610" font-size="22" font-weight="bold" fill="#0B2545">Les masques vont dans les deux sens : penser d'abord à la dépression.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
-    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 3 Dépression</text>
-    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
-    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">20</text>
+    <text x="64" y="694" font-size="14" fill="#52616F">Psychiatrie du sujet âgé · 3 Dépression</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#D63F1F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#52616F">20</text>
   </g>
 </svg>

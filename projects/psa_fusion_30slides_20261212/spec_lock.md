@@ -19,21 +19,21 @@
 - visual_style: editorial
 
 ## colors
-- background: #F6F1E7
-- secondary_bg: #ECE4D2
-- primary: #1F3A4D
-- accent: #A8431F
-- secondary_accent: #5E7F6B
-- body_text: #26302F
-- secondary_text: #5E5A50
-- divider: #CFC5B0
+- background: #F4F7FA
+- secondary_bg: #E1EBF4
+- primary: #0B2545
+- accent: #D63F1F
+- secondary_accent: #0E8C8C
+- body_text: #1B2B3A
+- secondary_text: #52616F
+- divider: #C5D1DC
 
 ## typography
 - font_family: Calibri, sans-serif
-- title_family: Cambria, serif
+- title_family: Calibri, sans-serif
 - body_family: Calibri, sans-serif
-- stat_family: Cambria, serif
-- display_family: Cambria, serif
+- stat_family: Calibri, sans-serif
+- display_family: Calibri, sans-serif
 - body: 22
 - title: 40
 - subtitle: 28

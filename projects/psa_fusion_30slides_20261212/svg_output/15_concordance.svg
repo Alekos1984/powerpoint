@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
   <g id="header" data-pptx-bounds="64 52 1152 94">
-    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 2 · CONCORDANCE DIAGNOSTIQUE</text>
-    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Le diagnostic du demandeur est-il le bon ?</text>
-    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
-    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">PARTIE 2 · CONCORDANCE DIAGNOSTIQUE</text>
+    <text x="64" y="122" font-size="40" font-weight="bold" fill="#0B2545">Le diagnostic du demandeur est-il le bon ?</text>
+    <rect x="64" y="140" width="56" height="3" fill="#D63F1F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#C5D1DC" stroke-width="1"/>
   </g>
   <g id="question" data-pptx-bounds="54 176 1011 96">
-    <text x="64" y="214" font-size="28" font-family="Cambria, serif" fill="#1F3A4D">Quel taux de concordance entre le diagnostic évoqué par<tspan x="64" dy="40">le médecin demandeur et le diagnostic final du psychiatre ?</tspan></text>
+    <text x="64" y="214" font-size="28" font-weight="bold" fill="#0B2545">Quel taux de concordance entre le diagnostic évoqué par<tspan x="64" dy="40">le médecin demandeur et le diagnostic final du psychiatre ?</tspan></text>
   </g>
   <g id="col-1" data-pptx-bounds="54 320 388 220">
-    <rect x="64" y="330" width="368" height="200" fill="#ECE4D2"/>
-    <rect x="64" y="330" width="368" height="4" fill="#A8431F"/>
-    <text x="88" y="370" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">QUESTION</text>
-    <text x="88" y="414" font-size="22" fill="#26302F">Le motif de la demande<tspan x="88" dy="31">reflète-t-il le diagnostic</tspan><tspan x="88" dy="31">final en institution ?</tspan></text>
+    <rect x="64" y="330" width="368" height="200" fill="#E1EBF4"/>
+    <rect x="64" y="330" width="368" height="4" fill="#D63F1F"/>
+    <text x="88" y="370" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">QUESTION</text>
+    <text x="88" y="414" font-size="22" fill="#1B2B3A">Le motif de la demande<tspan x="88" dy="31">reflète-t-il le diagnostic</tspan><tspan x="88" dy="31">final en institution ?</tspan></text>
   </g>
   <g id="col-2" data-pptx-bounds="446 320 388 220">
-    <rect x="456" y="330" width="368" height="200" rx="4" fill="none" stroke="#A8431F" stroke-width="2" stroke-dasharray="8 6"/>
-    <text x="480" y="370" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">MÉTHODE</text>
-    <text x="480" y="414" font-size="22" font-style="italic" fill="#5E5A50">Population, période,<tspan x="480" dy="31">critères diagnostiques</tspan></text>
-    <text x="480" y="508" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">À COMPLÉTER</text>
+    <rect x="456" y="330" width="368" height="200" rx="4" fill="none" stroke="#D63F1F" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="480" y="370" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">MÉTHODE</text>
+    <text x="480" y="414" font-size="22" font-style="italic" fill="#52616F">Population, période,<tspan x="480" dy="31">critères diagnostiques</tspan></text>
+    <text x="480" y="508" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">À COMPLÉTER</text>
   </g>
   <g id="col-3" data-pptx-bounds="838 320 388 220">
-    <rect x="848" y="330" width="368" height="200" rx="4" fill="none" stroke="#A8431F" stroke-width="2" stroke-dasharray="8 6"/>
-    <text x="872" y="370" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">RÉSULTATS</text>
-    <text x="872" y="414" font-size="22" font-style="italic" fill="#5E5A50">Taux de concordance,<tspan x="872" dy="31">diagnostics les plus</tspan><tspan x="872" dy="31">discordants</tspan></text>
-    <text x="872" y="508" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">À COMPLÉTER</text>
+    <rect x="848" y="330" width="368" height="200" rx="4" fill="none" stroke="#D63F1F" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="872" y="370" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">RÉSULTATS</text>
+    <text x="872" y="414" font-size="22" font-style="italic" fill="#52616F">Taux de concordance,<tspan x="872" dy="31">diagnostics les plus</tspan><tspan x="872" dy="31">discordants</tspan></text>
+    <text x="872" y="508" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">À COMPLÉTER</text>
   </g>
   <g id="repere" data-pptx-bounds="54 556 712 52">
-    <use data-icon="tabler-outline/book" x="64" y="566" width="32" height="32" fill="#5E7F6B"/>
-    <text x="108" y="589" font-size="22" fill="#26302F">Repère : Hentsch 2004 a étudié ce point en liaison hospitalière.</text>
+    <use data-icon="tabler-outline/book" x="64" y="566" width="32" height="32" fill="#0E8C8C"/>
+    <text x="108" y="589" font-size="22" fill="#1B2B3A">Repère : Hentsch 2004 a étudié ce point en liaison hospitalière.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
-    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 2 EHPAD et liaison</text>
-    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
-    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">15</text>
+    <text x="64" y="694" font-size="14" fill="#52616F">Psychiatrie du sujet âgé · 2 EHPAD et liaison</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#D63F1F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#52616F">15</text>
   </g>
 </svg>

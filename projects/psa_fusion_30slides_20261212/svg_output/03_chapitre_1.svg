@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="section">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7" />
-  <path id="ring-1" data-pptx-role="decoration" d="M1130 0A150 150 0 0 0 1280 150" fill="none" stroke="#CFC5B0" stroke-width="2" />
-  <path id="ring-2" data-pptx-role="decoration" d="M1055 0A225 225 0 0 0 1280 225" fill="none" stroke="#5E7F6B" stroke-width="2" stroke-opacity="0.6" />
-  <path id="ring-3" data-pptx-role="decoration" d="M980 0A300 300 0 0 0 1280 300" fill="none" stroke="#A8431F" stroke-width="12" />
-  <path id="ring-4" data-pptx-role="decoration" d="M905 0A375 375 0 0 0 1280 375" fill="none" stroke="#CFC5B0" stroke-width="2" />
-  <path id="ring-5" data-pptx-role="decoration" d="M830 0A450 450 0 0 0 1280 450" fill="none" stroke="#5E7F6B" stroke-width="2" stroke-opacity="0.5" />
-  <path id="ring-6" data-pptx-role="decoration" d="M755 0A525 525 0 0 0 1280 525" fill="none" stroke="#CFC5B0" stroke-width="2" />
-  <path id="ring-7" data-pptx-role="decoration" d="M680 0A600 600 0 0 0 1280 600" fill="none" stroke="#5E7F6B" stroke-width="2" stroke-opacity="0.35" />
-  <g id="chapter-title" data-pptx-bounds="88 150 700 320">
-    <text x="88" y="200" font-size="17" font-weight="bold" letter-spacing="3" fill="#A8431F">PARTIE 1 SUR 4</text>
-    <text x="88" y="300" font-family="Cambria, serif" font-size="72" fill="#A8431F">1</text>
-    <rect x="88" y="324" width="56" height="3" fill="#A8431F" />
-    <text x="88" y="384" font-family="Cambria, serif" font-size="48" fill="#1F3A4D">Qu'est-ce que la<tspan x="88" dy="58">psychiatrie du sujet âgé ?</tspan></text>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B2545" />
+  <path id="ring-1" data-pptx-role="decoration" d="M1130 720A150 150 0 0 1 1280 570" fill="none" stroke="#F4F7FA" stroke-width="2" stroke-opacity="0.35" />
+  <path id="ring-2" data-pptx-role="decoration" d="M1055 720A225 225 0 0 1 1280 495" fill="none" stroke="#7FD6D6" stroke-width="2" stroke-opacity="0.6" />
+  <path id="ring-3" data-pptx-role="decoration" d="M980 720A300 300 0 0 1 1280 420" fill="none" stroke="#FF6B45" stroke-width="12" />
+  <path id="ring-4" data-pptx-role="decoration" d="M905 720A375 375 0 0 1 1280 345" fill="none" stroke="#F4F7FA" stroke-width="2" stroke-opacity="0.3" />
+  <path id="ring-5" data-pptx-role="decoration" d="M830 720A450 450 0 0 1 1280 270" fill="none" stroke="#7FD6D6" stroke-width="2" stroke-opacity="0.5" />
+  <path id="ring-6" data-pptx-role="decoration" d="M755 720A525 525 0 0 1 1280 195" fill="none" stroke="#F4F7FA" stroke-width="2" stroke-opacity="0.22" />
+  <path id="ring-7" data-pptx-role="decoration" d="M680 720A600 600 0 0 1 1280 120" fill="none" stroke="#7FD6D6" stroke-width="2" stroke-opacity="0.35" />
+  <g id="chapter-title" data-pptx-bounds="78 173 769 299">
+    <text x="88" y="200" font-size="17" font-weight="bold" letter-spacing="3" fill="#FF9E80">PARTIE 1 SUR 4</text>
+    <text x="88" y="300" font-size="72" font-weight="bold" fill="#FF9E80">1</text>
+    <rect x="88" y="324" width="56" height="3" fill="#FF9E80" />
+    <text x="88" y="384" font-size="48" font-weight="bold" fill="#F4F7FA">Qu'est-ce que la<tspan x="88" dy="58">psychiatrie du sujet âgé ?</tspan></text>
   </g>
-  <g id="chapter-questions" data-pptx-bounds="88 490 640 130">
-    <text x="88" y="520" font-size="22" fill="#26302F"><tspan font-weight="bold" fill="#A8431F">Qui</tspan> est « âgé » ?<tspan x="88" dy="36"><tspan font-weight="bold" fill="#A8431F">À quoi</tspan> sert la spécialité ?</tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#A8431F">Quelles</tspan> sont ses trois missions ?</tspan></text>
+  <g id="chapter-questions" data-pptx-bounds="78 488 359 121">
+    <text x="88" y="520" font-size="22"><tspan font-weight="bold" fill="#FF9E80">Qui</tspan><tspan fill="#E1EBF4"> est « âgé » ?</tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">À quoi</tspan><tspan fill="#E1EBF4"> sert la spécialité ?</tspan></tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#FF9E80">Quelles</tspan><tspan fill="#E1EBF4"> sont ses trois missions ?</tspan></tspan></text>
   </g>
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32" fill="#5E5A50" font-size="14">
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32" fill="#C9D6E3" font-size="14">
     <text x="64" y="694">Psychiatrie du sujet âgé</text>
     <text x="1216" y="694" text-anchor="end">03</text>
   </g>

@@ -17,7 +17,7 @@
 | Artifact Afterlife | Support de cours remis aux participants, avec notes orateur |
 | Reading Mode | balanced |
 | Content Strategy | Équilibré : fusion de deux cours sans redondance, plan imposé par l'utilisateur, tous les faits restent sourcés (sources du cours ou recherche récente datée) |
-| Design Style | Revue médicale éditoriale : crème, bleu encre, terre cuite, vert sauge ; serif Cambria pour les titres, Calibri pour le corps ; filets fins, grands chiffres, motif de cernes d'arbre |
+| Design Style | Revue médicale éditoriale : crème, bleu encre, terre cuite, vert sauge ; serif Calibri pour les titres, Calibri pour le corps ; filets fins, grands chiffres, motif de cernes d'arbre |
 | AI Image Acquisition Path | not applicable |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
@@ -49,14 +49,14 @@
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #F6F1E7 | Fond de page |
-| Secondary background | #ECE4D2 | Panneaux, bandeaux, lignes de tableau |
-| Primary | #1F3A4D | Titres, champs sombres, chiffres clés |
-| Accent | #A8431F | Kicker, chiffre ou mot porteur, filet d'accent |
-| Secondary accent | #5E7F6B | Éléments de soin, repères positifs, motif secondaire |
-| Body text | #26302F | Texte courant |
-| Secondary text | #5E5A50 | Sources, légendes, notes de bas de page |
-| Divider | #CFC5B0 | Filets, bordures, quadrillage |
+| Background | #F4F7FA | Fond de page |
+| Secondary background | #E1EBF4 | Panneaux, bandeaux, lignes de tableau |
+| Primary | #0B2545 | Titres, champs sombres, chiffres clés |
+| Accent | #D63F1F | Kicker, chiffre ou mot porteur, filet d'accent |
+| Secondary accent | #0E8C8C | Éléments de soin, repères positifs, motif secondaire |
+| Body text | #1B2B3A | Texte courant |
+| Secondary text | #52616F | Sources, légendes, notes de bas de page |
+| Divider | #C5D1DC | Filets, bordures, quadrillage |
 
 ## IV. Typography System
 
@@ -64,16 +64,16 @@
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | Serif éditorial, chiffres alignés | Cambria | Cambria | serif |
+| Title | Serif éditorial, chiffres alignés | Calibri | Calibri | serif |
 | Body | Sans humaniste lisible | Calibri | Calibri | sans-serif |
-| Stat | Serif pour grands chiffres | Cambria | Cambria | serif |
-| Display | Serif pour titre de couverture et chiffres de chapitre | Cambria | Cambria | serif |
+| Stat | Serif pour grands chiffres | Calibri | Calibri | serif |
+| Display | Serif pour titre de couverture et chiffres de chapitre | Calibri | Calibri | serif |
 
-- **Title stack**: Cambria, serif
+- **Title stack**: Calibri, sans-serif
 - **Body stack**: Calibri, sans-serif
-- **Stat stack**: Cambria, serif
-- **Display stack**: Cambria, serif
-- **Role rationale**: stat et display restent dans la famille des titres pour que les grands chiffres appartiennent à la voix éditoriale ; Cambria a des chiffres alignés (Georgia a des chiffres elzéviriens, inadaptés aux statistiques).
+- **Stat stack**: Calibri, sans-serif
+- **Display stack**: Calibri, sans-serif
+- **Role rationale**: stat et display restent dans la famille des titres pour que les grands chiffres appartiennent à la voix éditoriale ; Calibri a des chiffres alignés (Georgia a des chiffres elzéviriens, inadaptés aux statistiques).
 
 ### Font Size Hierarchy
 

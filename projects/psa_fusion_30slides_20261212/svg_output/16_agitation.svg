@@ -1,55 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
   <g id="header" data-pptx-bounds="64 52 1152 94">
-    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 2 · AGITATION</text>
-    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Agitation : chercher la cause avant de prescrire</text>
-    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
-    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">PARTIE 2 · AGITATION</text>
+    <text x="64" y="122" font-size="40" font-weight="bold" fill="#0B2545">Agitation : chercher la cause avant de prescrire</text>
+    <rect x="64" y="140" width="56" height="3" fill="#D63F1F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#C5D1DC" stroke-width="1"/>
   </g>
   <g id="bars" data-pptx-bounds="54 169 482 281">
-    <text x="64" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">ENQUÊTE OCEAAN : SYMPTÔMES CONSTATÉS</text>
-    <text x="64" y="240" font-size="22" fill="#26302F">Modification du comportement verbal</text>
-    <rect x="64" y="254" width="400" height="22" fill="#A8431F"/>
-    <text x="476" y="273" font-size="22" font-weight="bold" fill="#1F3A4D">80 %</text>
-    <text x="64" y="320" font-size="22" fill="#26302F">Agressivité verbale</text>
-    <rect x="64" y="334" width="355" height="22" fill="#5E7F6B"/>
-    <text x="431" y="353" font-size="22" font-weight="bold" fill="#1F3A4D">71 %</text>
-    <text x="64" y="400" font-size="22" fill="#26302F">Agitation physique</text>
-    <rect x="64" y="414" width="300" height="22" fill="#1F3A4D"/>
-    <text x="376" y="433" font-size="22" font-weight="bold" fill="#1F3A4D">60 %</text>
+    <text x="64" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">ENQUÊTE OCEAAN : SYMPTÔMES CONSTATÉS</text>
+    <text x="64" y="240" font-size="22" fill="#1B2B3A">Modification du comportement verbal</text>
+    <rect x="64" y="254" width="400" height="22" fill="#D63F1F"/>
+    <text x="476" y="273" font-size="22" font-weight="bold" fill="#0B2545">80 %</text>
+    <text x="64" y="320" font-size="22" fill="#1B2B3A">Agressivité verbale</text>
+    <rect x="64" y="334" width="355" height="22" fill="#0E8C8C"/>
+    <text x="431" y="353" font-size="22" font-weight="bold" fill="#0B2545">71 %</text>
+    <text x="64" y="400" font-size="22" fill="#1B2B3A">Agitation physique</text>
+    <rect x="64" y="414" width="300" height="22" fill="#0B2545"/>
+    <text x="376" y="433" font-size="22" font-weight="bold" fill="#0B2545">60 %</text>
   </g>
   <g id="call" data-pptx-bounds="54 472 460 89">
-    <text x="64" y="530" font-size="48" font-family="Cambria, serif" fill="#A8431F">78 %</text>
-    <text x="190" y="514" font-size="22" fill="#26302F">ont reçu d'emblée un traitement<tspan x="190" dy="30">contre l'agitation</tspan></text>
+    <text x="64" y="530" font-size="48" font-weight="bold" fill="#D63F1F">78 %</text>
+    <text x="190" y="514" font-size="22" fill="#1B2B3A">ont reçu d'emblée un traitement<tspan x="190" dy="30">contre l'agitation</tspan></text>
   </g>
   <g id="steps" data-pptx-bounds="590 169 422 406">
-    <text x="600" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">LA DÉMARCHE EN QUATRE TEMPS</text>
-    <circle cx="624" cy="246" r="20" fill="#A8431F"/>
-    <text x="624" y="254" font-size="22" font-family="Cambria, serif" text-anchor="middle" fill="#F6F1E7">1</text>
-    <line x1="624" y1="266" x2="624" y2="320" stroke="#CFC5B0" stroke-width="2"/>
-    <text x="668" y="244" font-size="22" font-weight="bold" fill="#1F3A4D">Chercher la cause</text>
-    <text x="668" y="272" font-size="17" fill="#5E5A50">douleur, rétention, constipation,<tspan x="668" dy="22">médicaments, confusion</tspan></text>
-    <circle cx="624" cy="342" r="20" fill="#A8431F"/>
-    <text x="624" y="350" font-size="22" font-family="Cambria, serif" text-anchor="middle" fill="#F6F1E7">2</text>
-    <line x1="624" y1="362" x2="624" y2="416" stroke="#CFC5B0" stroke-width="2"/>
-    <text x="668" y="340" font-size="22" font-weight="bold" fill="#1F3A4D">Mesures non pharmacologiques</text>
-    <text x="668" y="368" font-size="17" fill="#5E5A50">environnement, rythme, relation</text>
-    <circle cx="624" cy="438" r="20" fill="#A8431F"/>
-    <text x="624" y="446" font-size="22" font-family="Cambria, serif" text-anchor="middle" fill="#F6F1E7">3</text>
-    <line x1="624" y1="458" x2="624" y2="512" stroke="#CFC5B0" stroke-width="2"/>
-    <text x="668" y="436" font-size="22" font-weight="bold" fill="#1F3A4D">Traitement court, si nécessaire</text>
-    <text x="668" y="464" font-size="17" fill="#5E5A50">la plus faible dose efficace</text>
-    <circle cx="624" cy="534" r="20" fill="#A8431F"/>
-    <text x="624" y="542" font-size="22" font-family="Cambria, serif" text-anchor="middle" fill="#F6F1E7">4</text>
-    <text x="668" y="532" font-size="22" font-weight="bold" fill="#1F3A4D">Réévaluer</text>
-    <text x="668" y="560" font-size="17" fill="#5E5A50">bénéfice, tolérance, arrêt possible</text>
+    <text x="600" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">LA DÉMARCHE EN QUATRE TEMPS</text>
+    <circle cx="624" cy="246" r="20" fill="#D63F1F"/>
+    <text x="624" y="254" font-size="22" font-weight="bold" text-anchor="middle" fill="#F4F7FA">1</text>
+    <line x1="624" y1="266" x2="624" y2="320" stroke="#C5D1DC" stroke-width="2"/>
+    <text x="668" y="244" font-size="22" font-weight="bold" fill="#0B2545">Chercher la cause</text>
+    <text x="668" y="272" font-size="17" fill="#52616F">douleur, rétention, constipation,<tspan x="668" dy="22">médicaments, confusion</tspan></text>
+    <circle cx="624" cy="342" r="20" fill="#D63F1F"/>
+    <text x="624" y="350" font-size="22" font-weight="bold" text-anchor="middle" fill="#F4F7FA">2</text>
+    <line x1="624" y1="362" x2="624" y2="416" stroke="#C5D1DC" stroke-width="2"/>
+    <text x="668" y="340" font-size="22" font-weight="bold" fill="#0B2545">Mesures non pharmacologiques</text>
+    <text x="668" y="368" font-size="17" fill="#52616F">environnement, rythme, relation</text>
+    <circle cx="624" cy="438" r="20" fill="#D63F1F"/>
+    <text x="624" y="446" font-size="22" font-weight="bold" text-anchor="middle" fill="#F4F7FA">3</text>
+    <line x1="624" y1="458" x2="624" y2="512" stroke="#C5D1DC" stroke-width="2"/>
+    <text x="668" y="436" font-size="22" font-weight="bold" fill="#0B2545">Traitement court, si nécessaire</text>
+    <text x="668" y="464" font-size="17" fill="#52616F">la plus faible dose efficace</text>
+    <circle cx="624" cy="534" r="20" fill="#D63F1F"/>
+    <text x="624" y="542" font-size="22" font-weight="bold" text-anchor="middle" fill="#F4F7FA">4</text>
+    <text x="668" y="532" font-size="22" font-weight="bold" fill="#0B2545">Réévaluer</text>
+    <text x="668" y="560" font-size="17" fill="#52616F">bénéfice, tolérance, arrêt possible</text>
   </g>
   <g id="source" data-pptx-bounds="64 638 1152 26">
-    <text x="64" y="654" font-size="14" fill="#5E5A50">Enquête OCEAAN, citée dans le cours. Conséquences d'une prescription d'emblée : iatrogénie, morbidité et mortalité accrues.</text>
+    <text x="64" y="654" font-size="14" fill="#52616F">Enquête OCEAAN, citée dans le cours. Conséquences d'une prescription d'emblée : iatrogénie, morbidité et mortalité accrues.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
-    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 2 EHPAD et liaison</text>
-    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
-    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">16</text>
+    <text x="64" y="694" font-size="14" fill="#52616F">Psychiatrie du sujet âgé · 2 EHPAD et liaison</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#D63F1F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#52616F">16</text>
   </g>
 </svg>

@@ -1,43 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F7FA"/>
   <g id="header" data-pptx-bounds="64 52 1152 94">
-    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 1 · MISSION 3</text>
-    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Mission 3 : chaque démence a ses symptômes</text>
-    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
-    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">PARTIE 1 · MISSION 3</text>
+    <text x="64" y="122" font-size="40" font-weight="bold" fill="#0B2545">Mission 3 : chaque démence a ses symptômes</text>
+    <rect x="64" y="140" width="56" height="3" fill="#D63F1F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#C5D1DC" stroke-width="1"/>
   </g>
   <g id="table" data-pptx-bounds="54 169 1172 399">
-    <text x="64" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">DÉMENCE</text>
-    <text x="340" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">SYMPTÔME DOMINANT</text>
-    <text x="840" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">À NE PAS CONFONDRE AVEC</text>
-    <line x1="64" y1="210" x2="1216" y2="210" stroke="#1F3A4D" stroke-width="2"/>
-    <text x="64" y="254" font-size="22" font-weight="bold" fill="#1F3A4D">Alzheimer débutant</text>
-    <text x="340" y="254" font-size="22" fill="#26302F">apathie, dépression</text>
-    <text x="840" y="254" font-size="22" font-weight="bold" fill="#A8431F">dépression</text>
-    <line x1="64" y1="300" x2="1216" y2="300" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="64" y="340" font-size="22" font-weight="bold" fill="#1F3A4D">Corps de Lewy</text>
-    <text x="340" y="340" font-size="22" fill="#26302F">délire, hallucinations</text>
-    <text x="840" y="340" font-size="22" font-weight="bold" fill="#A8431F">psychose</text>
-    <line x1="64" y1="386" x2="1216" y2="386" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="64" y="426" font-size="22" font-weight="bold" fill="#1F3A4D">Démence vasculaire</text>
-    <text x="340" y="426" font-size="22" fill="#26302F">irritabilité, apathie, hyperémotivité</text>
-    <text x="840" y="426" font-size="22" font-weight="bold" fill="#A8431F">état mixte</text>
-    <line x1="64" y1="472" x2="1216" y2="472" stroke="#CFC5B0" stroke-width="1"/>
-    <text x="64" y="512" font-size="22" font-weight="bold" fill="#1F3A4D">Démence fronto-temporale</text>
-    <text x="340" y="512" font-size="22" fill="#26302F">perte des convenances sociales,<tspan x="340" dy="30">indifférence affective, négligence physique</tspan></text>
-    <text x="840" y="512" font-size="22" font-weight="bold" fill="#A8431F">manie</text>
-    <line x1="64" y1="558" x2="1216" y2="558" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">DÉMENCE</text>
+    <text x="340" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">SYMPTÔME DOMINANT</text>
+    <text x="840" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#D63F1F">À NE PAS CONFONDRE AVEC</text>
+    <line x1="64" y1="210" x2="1216" y2="210" stroke="#0B2545" stroke-width="2"/>
+    <text x="64" y="254" font-size="22" font-weight="bold" fill="#0B2545">Alzheimer débutant</text>
+    <text x="340" y="254" font-size="22" fill="#1B2B3A">apathie, dépression</text>
+    <text x="840" y="254" font-size="22" font-weight="bold" fill="#D63F1F">dépression</text>
+    <line x1="64" y1="300" x2="1216" y2="300" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="64" y="340" font-size="22" font-weight="bold" fill="#0B2545">Corps de Lewy</text>
+    <text x="340" y="340" font-size="22" fill="#1B2B3A">délire, hallucinations</text>
+    <text x="840" y="340" font-size="22" font-weight="bold" fill="#D63F1F">psychose</text>
+    <line x1="64" y1="386" x2="1216" y2="386" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="64" y="426" font-size="22" font-weight="bold" fill="#0B2545">Démence vasculaire</text>
+    <text x="340" y="426" font-size="22" fill="#1B2B3A">irritabilité, apathie, hyperémotivité</text>
+    <text x="840" y="426" font-size="22" font-weight="bold" fill="#D63F1F">état mixte</text>
+    <line x1="64" y1="472" x2="1216" y2="472" stroke="#C5D1DC" stroke-width="1"/>
+    <text x="64" y="512" font-size="22" font-weight="bold" fill="#0B2545">Démence fronto-temporale</text>
+    <text x="340" y="512" font-size="22" fill="#1B2B3A">perte des convenances sociales,<tspan x="340" dy="30">indifférence affective, négligence physique</tspan></text>
+    <text x="840" y="512" font-size="22" font-weight="bold" fill="#D63F1F">manie</text>
+    <line x1="64" y1="558" x2="1216" y2="558" stroke="#C5D1DC" stroke-width="1"/>
   </g>
   <g id="note" data-pptx-bounds="54 576 843 52">
-    <use data-icon="tabler-outline/first-aid-kit" x="64" y="586" width="32" height="32" fill="#5E7F6B"/>
-    <text x="108" y="609" font-size="22" fill="#26302F">Penser aussi aux causes organiques : tumeurs, encéphalites, endocrinopathies.</text>
+    <use data-icon="tabler-outline/first-aid-kit" x="64" y="586" width="32" height="32" fill="#0E8C8C"/>
+    <text x="108" y="609" font-size="22" fill="#1B2B3A">Penser aussi aux causes organiques : tumeurs, encéphalites, endocrinopathies.</text>
   </g>
   <g id="source" data-pptx-bounds="64 638 1152 26">
-    <text x="64" y="654" font-size="14" fill="#5E5A50">Repères cliniques classiques, tirés du cours. Aucun chiffre sur cette page.</text>
+    <text x="64" y="654" font-size="14" fill="#52616F">Repères cliniques classiques, tirés du cours. Aucun chiffre sur cette page.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
-    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 1 Cadre</text>
-    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
-    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">10</text>
+    <text x="64" y="694" font-size="14" fill="#52616F">Psychiatrie du sujet âgé · 1 Cadre</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#D63F1F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#52616F">10</text>
   </g>
 </svg>
