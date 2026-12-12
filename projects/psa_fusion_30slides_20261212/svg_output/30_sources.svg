@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7" />
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">ANNEXE · RÉFÉRENCES</text>
+    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Sources et références</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F" />
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1" />
+  </g>
+  <g id="officiel" data-pptx-bounds="54 169 560 320" font-size="17">
+    <text x="64" y="196" font-weight="bold" letter-spacing="2" fill="#A8431F">DONNÉES OFFICIELLES ET INSTITUTIONS</text>
+    <text x="64" y="236" fill="#26302F">Insee : bilan démographique 2025 ; projections de population 2026<tspan x="64" dy="34">Santé publique France : conduites suicidaires, bilan 2024</tspan><tspan x="64" dy="34">Santé publique France : Baromètre santé 2005, 2010, 2024</tspan><tspan x="64" dy="34">DREES : enquête EHPA 2011 ; CARE-Institutions 2016 ; EHPAD 2022</tspan><tspan x="64" dy="34">HAS : guides téléconsultation et téléexpertise, 2019</tspan><tspan x="64" dy="34">ARS Pays de la Loire : télémédecine en gérontopsychiatrie (CH Cholet)</tspan><tspan x="64" dy="34">CHU Toulouse : retour d'expérience en gérontopsychiatrie</tspan><tspan x="64" dy="34">Vidal : dépression de la personne âgée</tspan></text>
+  </g>
+  <g id="litterature" data-pptx-bounds="654 169 489 252" font-size="17">
+    <text x="664" y="196" font-weight="bold" letter-spacing="2" fill="#A8431F">LITTÉRATURE ET COURS</text>
+    <text x="664" y="236" fill="#26302F">Ritchie 2004 ; McSweeney 2008 ; Östling 2002 (prévalences)<tspan x="664" dy="34">Ruskin 1985 ; Hentsch 2004 ; Schellhorn 2009 ;</tspan><tspan x="664" dy="34">Yamada 2010 ; Mukaetova-Ladinska 2011 (liaison)</tspan><tspan x="664" dy="34">Lipowski 1989 (gérontopsychiatrie de liaison)</tspan><tspan x="664" dy="34">Cours du Dr H. Cohen, gérontopsychiatre : cours aux internes</tspan><tspan x="664" dy="34">et Psychiatrie du sujet âgé (ressources de ce cours)</tspan></text>
+  </g>
+  <g id="note" data-pptx-bounds="54 550 1097 52">
+    <use data-icon="tabler-outline/checklist" x="64" y="560" width="32" height="32" fill="#5E7F6B" />
+    <text x="108" y="584" font-size="17" font-weight="bold" fill="#1F3A4D">Chaque chiffre est daté et sourcé. Les algorithmes (dépression, téléconsultation) sont des synthèses pédagogiques à valider.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · Sources</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5" />
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">30</text>
+  </g>
+</svg>

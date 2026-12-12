@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 2 · LIAISON</text>
+    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Peu d'études, des chiffres qui divergent</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="table" data-pptx-bounds="54 169 776 435">
+    <text x="64" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">ÉTUDE</text>
+    <text x="320" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">EFFECTIF</text>
+    <text x="470" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">RÉSULTATS</text>
+    <line x1="64" y1="210" x2="820" y2="210" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="64" y="250" font-size="22" font-weight="bold" fill="#1F3A4D">Ruskin 1985</text>
+    <text x="320" y="250" font-size="22" fill="#26302F">67</text>
+    <text x="470" y="250" font-size="22" fill="#26302F">dépression 24 %,<tspan x="470" dy="27">démence 19 %, délire 18 %</tspan></text>
+    <line x1="64" y1="290" x2="820" y2="290" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="326" font-size="22" font-weight="bold" fill="#1F3A4D">Hentsch 2004</text>
+    <text x="320" y="326" font-size="22" fill="#26302F">1 106</text>
+    <text x="470" y="326" font-size="22" fill="#26302F">humeur 33 %,<tspan x="470" dy="27">cognitif 20 %</tspan></text>
+    <line x1="64" y1="366" x2="820" y2="366" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="402" font-size="22" font-weight="bold" fill="#1F3A4D">Schellhorn 2009</text>
+    <text x="320" y="402" font-size="22" fill="#26302F">487 (&gt;60 ans)</text>
+    <text x="470" y="402" font-size="22" fill="#26302F">dépression 29,3 %, délire 28,5 %,<tspan x="470" dy="27">démence 33,3 %</tspan></text>
+    <line x1="64" y1="442" x2="820" y2="442" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="478" font-size="22" font-weight="bold" fill="#1F3A4D">Yamada 2010</text>
+    <text x="320" y="478" font-size="22" fill="#26302F">172</text>
+    <text x="470" y="478" font-size="22" fill="#26302F">humeur 3,5 %,<tspan x="470" dy="27">démence 14 %</tspan></text>
+    <line x1="64" y1="518" x2="820" y2="518" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="64" y="554" font-size="22" font-weight="bold" fill="#1F3A4D">Mukaetova-Ladinska 2011</text>
+    <text x="320" y="554" font-size="22" fill="#26302F">4 637</text>
+    <text x="470" y="554" font-size="22" fill="#26302F">humeur 28 %,<tspan x="470" dy="27">troubles cognitifs 17 à 48,8 %</tspan></text>
+    <line x1="64" y1="594" x2="820" y2="594" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="limites" data-pptx-bounds="850 170 376 220">
+    <rect x="860" y="180" width="356" height="200" fill="#ECE4D2"/>
+    <rect x="860" y="180" width="5" height="200" fill="#A8431F"/>
+    <text x="884" y="214" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">LIMITES COMMUNES</text>
+    <text x="884" y="254" font-size="22" fill="#26302F">Subjectivité du diagnostic<tspan x="884" dy="36">Cohortes non comparables</tspan><tspan x="884" dy="36">Effet centre</tspan></text>
+  </g>
+  <g id="stat" data-pptx-bounds="850 420 313 135">
+    <text x="860" y="470" font-size="40" font-family="Cambria, serif" fill="#A8431F">3,5 à 33 %</text>
+    <text x="860" y="508" font-size="22" fill="#26302F">de dépression selon l'étude :<tspan x="860" dy="30">neuf articles seulement</tspan></text>
+  </g>
+  <g id="source" data-pptx-bounds="64 638 1152 26">
+    <text x="64" y="654" font-size="14" fill="#5E5A50">Ruskin 1985 ; Hentsch 2004 ; Schellhorn 2009 ; Yamada 2010 ; Mukaetova-Ladinska 2011, cités dans le cours.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 2 EHPAD et liaison</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">14</text>
+  </g>
+</svg>

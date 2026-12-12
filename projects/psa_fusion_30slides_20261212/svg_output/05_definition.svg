@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 1 · DÉFINITIONS</text>
+    <text x="64" y="122" font-family="Cambria, serif" font-size="40" fill="#1F3A4D">Une spécialité récente, née d'un constat de dépendance</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="oms-quote" data-pptx-bounds="64 168 680 290">
+    <text x="64" y="198" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">OMS, 1996</text>
+    <rect x="64" y="216" width="4" height="218" fill="#A8431F"/>
+    <text x="92" y="250" font-family="Cambria, serif" font-size="28" fill="#1F3A4D"><tspan x="92" dy="0">« Une branche de la psychiatrie qui a pour</tspan><tspan x="92" dy="42">objectifs généraux de <tspan font-weight="bold">dépister, traiter,</tspan></tspan><tspan x="92" dy="42"><tspan font-weight="bold">évaluer, prévenir</tspan> tous les types de</tspan><tspan x="92" dy="42">pathologies psychiatriques du sujet âgé</tspan><tspan x="92" dy="42">et leurs conséquences. »</tspan></text>
+  </g>
+  <g id="field-1" data-pptx-bounds="64 480 330 146">
+    <line x1="64" y1="486" x2="380" y2="486" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="64" y="516" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">CHAMP 1</text>
+    <text x="64" y="550" font-size="22" fill="#26302F">Troubles psycho-<tspan x="64" dy="33">comportementaux des démences</tspan></text>
+  </g>
+  <g id="field-2" data-pptx-bounds="424 480 330 146">
+    <line x1="424" y1="486" x2="740" y2="486" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="424" y="516" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">CHAMP 2</text>
+    <text x="424" y="550" font-size="22" fill="#26302F">Troubles psychiatriques de<tspan x="424" dy="33">découverte tardive ou</tspan><tspan x="424" dy="33">« vieillis »</tspan></text>
+  </g>
+  <g id="chain-1" data-pptx-bounds="780 176 436 96">
+    <rect x="780" y="176" width="436" height="96" rx="4" fill="#ECE4D2"/>
+    <rect x="780" y="176" width="4" height="96" fill="#5E7F6B"/>
+    <text x="998" y="216" font-size="22" font-weight="bold" text-anchor="middle" fill="#1F3A4D">Un trouble psychiatrique</text>
+    <text x="998" y="246" font-size="17" text-anchor="middle" fill="#5E5A50">dépression, délire, symptômes de la démence</text>
+  </g>
+  <g id="p05-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="978 284 40 52" fill="#A8431F" stroke="none">
+<path d="M 978 316 L 988 316 L 988 284 L 1008 284 L 1008 316 L 1018 316 L 998 336 Z"/>
+</g>
+  <g id="chain-2" data-pptx-bounds="780 344 436 96">
+    <rect x="780" y="344" width="436" height="96" rx="4" fill="#ECE4D2"/>
+    <rect x="780" y="344" width="4" height="96" fill="#5E7F6B"/>
+    <text x="998" y="384" font-size="22" font-weight="bold" text-anchor="middle" fill="#1F3A4D">Une dépendance</text>
+    <text x="998" y="414" font-size="17" text-anchor="middle" fill="#5E5A50">l'une des causes principales chez la personne âgée</text>
+  </g>
+  <g id="p05-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="978 452 40 52" fill="#A8431F" stroke="none">
+<path d="M 978 484 L 988 484 L 988 452 L 1008 452 L 1008 484 L 1018 484 L 998 504 Z"/>
+</g>
+  <g id="chain-3" data-pptx-bounds="780 512 436 96">
+    <rect x="780" y="512" width="436" height="96" rx="4" fill="#1F3A4D"/>
+    <text x="998" y="552" font-size="22" font-weight="bold" text-anchor="middle" fill="#F6F1E7">Un placement en EHPAD</text>
+    <text x="998" y="582" font-size="17" text-anchor="middle" fill="#D8D2C2">ou une hospitalisation, très souvent</text>
+  </g>
+  <g id="source" data-pptx-bounds="64 638 1152 26">
+    <text x="64" y="654" font-size="14" fill="#5E5A50">Source : OMS 1996, cité dans le cours du Dr H. Cohen.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 1 Cadre</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">05</text>
+  </g>
+</svg>

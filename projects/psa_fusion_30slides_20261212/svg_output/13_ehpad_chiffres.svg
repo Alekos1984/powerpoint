@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 2 · EHPAD EN CHIFFRES</text>
+    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">En EHPAD, la psychiatrie est la règle</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="stat-main" data-pptx-bounds="54 169 359 378">
+    <text x="64" y="196" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">ANTIDÉPRESSEURS</text>
+    <text x="64" y="290" font-size="72" font-family="Cambria, serif" fill="#A8431F">47 %</text>
+    <text x="64" y="336" font-size="22" fill="#26302F">des résidents d'EHPAD<tspan x="64" dy="31">prennent un antidépresseur</tspan></text>
+    <text x="64" y="432" font-size="17" font-weight="bold" fill="#1F3A4D">EHPAD</text>
+    <rect x="64" y="444" width="282" height="22" fill="#A8431F"/>
+    <text x="64" y="500" font-size="17" font-weight="bold" fill="#1F3A4D">Domicile</text>
+    <rect x="64" y="512" width="84" height="22" fill="#5E7F6B"/>
+    <text x="360" y="462" font-size="22" font-weight="bold" fill="#A8431F">47 %</text>
+    <text x="162" y="530" font-size="22" font-weight="bold" fill="#5E7F6B">14 %</text>
+  </g>
+  <g id="reperes" data-pptx-bounds="590 188 636 390">
+    <text x="600" y="230" font-size="28" font-family="Cambria, serif" fill="#1F3A4D">91 %</text>
+    <text x="850" y="220" font-size="22" fill="#26302F">ont une affection<tspan x="850" dy="28">neuropsychiatrique</tspan></text>
+    <line x1="600" y1="268" x2="1216" y2="268" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="600" y="330" font-size="28" font-family="Cambria, serif" fill="#1F3A4D">40 % · 35 %</text>
+    <text x="850" y="320" font-size="22" fill="#26302F">état dépressif ; troubles chroniques<tspan x="850" dy="28">du comportement</tspan></text>
+    <line x1="600" y1="368" x2="1216" y2="368" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="600" y="430" font-size="28" font-family="Cambria, serif" fill="#1F3A4D">1 sur 3</text>
+    <text x="850" y="420" font-size="22" fill="#26302F">en détresse psychologique,<tspan x="850" dy="28">contre 1 sur 4 à domicile</tspan></text>
+    <line x1="600" y1="468" x2="1216" y2="468" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="600" y="530" font-size="28" font-family="Cambria, serif" fill="#1F3A4D">≈ 7 500</text>
+    <text x="850" y="520" font-size="22" fill="#26302F">EHPAD en France, soit 615 000<tspan x="850" dy="28">places en 2022</tspan></text>
+    <line x1="600" y1="568" x2="1216" y2="568" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="source" data-pptx-bounds="64 638 1152 26">
+    <text x="64" y="654" font-size="14" fill="#5E5A50">DREES : enquête EHPA 2011 (91 %, 40 %, 35 %) ; CARE-Institutions 2016 ; EHPAD 2022. 47 % contre 14 % : antidépresseurs, DREES.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 2 EHPAD et liaison</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">13</text>
+  </g>
+</svg>

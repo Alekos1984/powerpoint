@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 4 · CADRE</text>
+    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Quand proposer une téléconsultation ?</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="def-tc" data-pptx-bounds="54 162 584 112">
+    <rect x="64" y="172" width="564" height="92" fill="#ECE4D2"/>
+    <rect x="64" y="172" width="5" height="92" fill="#5E7F6B"/>
+    <text x="88" y="204" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">TÉLÉCONSULTATION</text>
+    <text x="88" y="238" font-size="22" fill="#26302F">Acte à distance avec vidéotransmission (HAS 2019).</text>
+  </g>
+  <g id="def-te" data-pptx-bounds="642 162 584 112">
+    <rect x="652" y="172" width="564" height="92" fill="#ECE4D2"/>
+    <rect x="652" y="172" width="5" height="92" fill="#1F3A4D"/>
+    <text x="676" y="204" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">TÉLÉEXPERTISE</text>
+    <text x="676" y="238" font-size="22" fill="#26302F">Avis sur dossier, sans vidéo.</text>
+  </g>
+  <g id="indications" data-pptx-bounds="54 288 576 259">
+    <text x="64" y="326" font-size="28" font-family="Cambria, serif" fill="#5E7F6B">Indications proposées</text>
+    <line x1="64" y1="342" x2="620" y2="342" stroke="#5E7F6B" stroke-width="2"/>
+    <use data-icon="tabler-outline/check" x="64" y="364" width="28" height="28" fill="#5E7F6B"/>
+    <text x="104" y="386" font-size="22" fill="#26302F">Suivi d'une dépression stabilisée</text>
+    <use data-icon="tabler-outline/check" x="64" y="412" width="28" height="28" fill="#5E7F6B"/>
+    <text x="104" y="434" font-size="22" fill="#26302F">Ajustement ou réduction des psychotropes</text>
+    <use data-icon="tabler-outline/check" x="64" y="460" width="28" height="28" fill="#5E7F6B"/>
+    <text x="104" y="482" font-size="22" fill="#26302F">Avis sur agitation ou SPCD, avec l'équipe</text>
+    <use data-icon="tabler-outline/check" x="64" y="508" width="28" height="28" fill="#5E7F6B"/>
+    <text x="104" y="530" font-size="22" fill="#26302F">Avant une hospitalisation</text>
+  </g>
+  <g id="limites" data-pptx-bounds="670 288 556 259">
+    <text x="680" y="326" font-size="28" font-family="Cambria, serif" fill="#A8431F">Limites</text>
+    <line x1="680" y1="342" x2="1216" y2="342" stroke="#A8431F" stroke-width="2"/>
+    <use data-icon="tabler-outline/x" x="680" y="364" width="28" height="28" fill="#A8431F"/>
+    <text x="720" y="386" font-size="22" fill="#26302F">Urgence suicidaire</text>
+    <use data-icon="tabler-outline/x" x="680" y="412" width="28" height="28" fill="#A8431F"/>
+    <text x="720" y="434" font-size="22" fill="#26302F">Confusion aiguë</text>
+    <use data-icon="tabler-outline/x" x="680" y="460" width="28" height="28" fill="#A8431F"/>
+    <text x="720" y="482" font-size="22" fill="#26302F">Examen somatique nécessaire</text>
+    <use data-icon="tabler-outline/x" x="680" y="508" width="28" height="28" fill="#A8431F"/>
+    <text x="720" y="530" font-size="22" fill="#26302F">Surdité ou trouble majeur sans relais</text>
+  </g>
+  <g id="atout" data-pptx-bounds="54 564 1036 52">
+    <use data-icon="tabler-outline/bulb" x="64" y="574" width="32" height="32" fill="#A8431F"/>
+    <text x="108" y="598" font-size="22" fill="#1F3A4D">Atout : les résidents fragiles consultent sans se déplacer, avec un accès plus rapide à un avis.</text>
+  </g>
+  <g id="source" data-pptx-bounds="64 638 1152 26">
+    <text x="64" y="654" font-size="14" fill="#5E5A50">HAS 2019. Aucune liste officielle d'indications psychiatriques en EHPAD retrouvée : indications proposées par le cours, à valider.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 4 Téléconsultation</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">26</text>
+  </g>
+</svg>

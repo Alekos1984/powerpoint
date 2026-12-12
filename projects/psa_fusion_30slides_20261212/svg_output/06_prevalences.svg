@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 1 · ÉPIDÉMIOLOGIE</text>
+    <text x="64" y="122" font-family="Cambria, serif" font-size="40" fill="#1F3A4D">En institution, les troubles changent d'échelle</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="legend" data-pptx-bounds="64 164 900 30">
+    <rect x="64" y="172" width="16" height="16" fill="#5E7F6B"/>
+    <text x="90" y="186" font-size="17" fill="#26302F">Population générale</text>
+    <rect x="290" y="172" width="16" height="16" fill="#A8431F"/>
+    <text x="316" y="186" font-size="17" fill="#26302F">Institution ou hospitalisation au long cours</text>
+  </g>
+  <g id="range-chart" data-pptx-bounds="64 200 1152 350">
+    <line x1="300" y1="224" x2="300" y2="548" stroke="#26302F" stroke-width="1.5"/>
+    <line x1="476" y1="224" x2="476" y2="548" stroke="#CFC5B0" stroke-width="1"/>
+    <line x1="652" y1="224" x2="652" y2="548" stroke="#CFC5B0" stroke-width="1"/>
+    <line x1="828" y1="224" x2="828" y2="548" stroke="#CFC5B0" stroke-width="1"/>
+    <line x1="1004" y1="224" x2="1004" y2="548" stroke="#CFC5B0" stroke-width="1"/>
+    <line x1="1180" y1="224" x2="1180" y2="548" stroke="#CFC5B0" stroke-width="1"/>
+    <text x="300" y="216" font-size="14" text-anchor="middle" fill="#5E5A50">0 %</text>
+    <text x="476" y="216" font-size="14" text-anchor="middle" fill="#5E5A50">10 %</text>
+    <text x="652" y="216" font-size="14" text-anchor="middle" fill="#5E5A50">20 %</text>
+    <text x="828" y="216" font-size="14" text-anchor="middle" fill="#5E5A50">30 %</text>
+    <text x="1004" y="216" font-size="14" text-anchor="middle" fill="#5E5A50">40 %</text>
+    <text x="1180" y="216" font-size="14" text-anchor="middle" fill="#5E5A50">50 %</text>
+    <text x="64" y="256" font-size="22" font-weight="bold" fill="#1F3A4D">Troubles<tspan x="64" dy="28">de l'humeur</tspan></text>
+    <rect x="335.2" y="232" width="17.6" height="26" fill="#5E7F6B"/>
+    <text x="362" y="251" font-size="17" font-weight="bold" fill="#46634F">2-3 %</text>
+    <rect x="476" y="266" width="598.4" height="26" fill="#A8431F"/>
+    <text x="1084" y="285" font-size="17" font-weight="bold" fill="#A8431F">10-44 %</text>
+    <text x="64" y="376" font-size="22" font-weight="bold" fill="#1F3A4D">Troubles<tspan x="64" dy="28">psychotiques</tspan></text>
+    <rect x="300" y="352" width="29.9" height="26" fill="#5E7F6B"/>
+    <text x="340" y="371" font-size="17" font-weight="bold" fill="#46634F">1,7 %</text>
+    <rect x="300" y="386" width="177.8" height="26" fill="#A8431F"/>
+    <text x="488" y="405" font-size="17" font-weight="bold" fill="#A8431F">10,1 %</text>
+    <text x="64" y="496" font-size="22" font-weight="bold" fill="#1F3A4D">Troubles<tspan x="64" dy="28">anxieux</tspan></text>
+    <rect x="423.2" y="472" width="123.2" height="26" fill="#5E7F6B"/>
+    <text x="556" y="491" font-size="17" font-weight="bold" fill="#46634F">7-14 %</text>
+    <text x="312" y="525" font-size="17" font-style="italic" fill="#5E5A50">non renseigné dans les études citées</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="64 572 1152 52">
+    <rect x="64" y="572" width="1152" height="52" fill="#5E7F6B" fill-opacity="0.12"/>
+    <text x="88" y="605" font-size="22" fill="#1F3A4D"><tspan font-weight="bold">À retenir :</tspan> plusieurs fois plus fréquents en institution, mais méthodes et échelles variables selon les études.</text>
+  </g>
+  <g id="source" data-pptx-bounds="64 638 1152 26">
+    <text x="64" y="654" font-size="14" fill="#5E5A50">Sources : Ritchie 2004 (population générale) ; McSweeney 2008 (dépression en institution) ; Östling 2002 (troubles psychotiques) ; cités dans le cours du Dr H. Cohen.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 1 Cadre</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">06</text>
+  </g>
+</svg>

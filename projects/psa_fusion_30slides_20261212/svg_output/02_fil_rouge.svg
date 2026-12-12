@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="toc">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">FIL ROUGE</text>
+    <text x="64" y="122" font-family="Cambria, serif" font-size="40" fill="#1F3A4D">Quatre étapes, du cadre à la pratique</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="part-1" data-pptx-bounds="64 170 264 330">
+    <text x="64" y="250" font-family="Cambria, serif" font-size="72" fill="#A8431F">1</text>
+    <line x1="64" y1="272" x2="328" y2="272" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="64" y="312" font-family="Cambria, serif" font-size="28" fill="#1F3A4D">Qu'est-ce que la<tspan x="64" dy="34">psychiatrie du</tspan><tspan x="64" dy="34">sujet âgé ?</tspan></text>
+    <text x="64" y="428" font-size="17" fill="#5E5A50">Qui est âgé, définition et<tspan x="64" dy="26">les trois missions</tspan></text>
+    <text x="64" y="486" font-size="17" font-weight="bold" fill="#A8431F">≈ 12 min</text>
+  </g>
+  <g id="part-2" data-pptx-bounds="360 170 264 330">
+    <text x="360" y="250" font-family="Cambria, serif" font-size="72" fill="#A8431F">2</text>
+    <line x1="360" y1="272" x2="624" y2="272" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="360" y="312" font-family="Cambria, serif" font-size="28" fill="#1F3A4D">Spécificités en<tspan x="360" dy="34">EHPAD et en</tspan><tspan x="360" dy="34">liaison</tspan></text>
+    <text x="360" y="428" font-size="17" fill="#5E5A50">Liaison, chiffres, concordance<tspan x="360" dy="26">diagnostique, prescription</tspan></text>
+    <text x="360" y="486" font-size="17" font-weight="bold" fill="#A8431F">≈ 10 min</text>
+  </g>
+  <g id="part-3" data-pptx-bounds="656 170 264 330">
+    <text x="656" y="250" font-family="Cambria, serif" font-size="72" fill="#A8431F">3</text>
+    <line x1="656" y1="272" x2="920" y2="272" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="656" y="312" font-family="Cambria, serif" font-size="28" fill="#1F3A4D">Focus : la<tspan x="656" dy="34">dépression du</tspan><tspan x="656" dy="34">sujet âgé</tspan></text>
+    <text x="656" y="428" font-size="17" fill="#5E5A50">Masques, diagnostics différentiels,<tspan x="656" dy="26">suicide, traitement et ECT</tspan></text>
+    <text x="656" y="486" font-size="17" font-weight="bold" fill="#A8431F">≈ 11 min</text>
+  </g>
+  <g id="part-4" data-pptx-bounds="952 170 264 330">
+    <text x="952" y="250" font-family="Cambria, serif" font-size="72" fill="#A8431F">4</text>
+    <line x1="952" y1="272" x2="1216" y2="272" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="952" y="312" font-family="Cambria, serif" font-size="28" fill="#1F3A4D">La téléconsultation<tspan x="952" dy="34">du sujet âgé</tspan></text>
+    <text x="952" y="394" font-size="17" fill="#5E5A50">Indications, algorithme de<tspan x="952" dy="26">décision, conditions de réussite</tspan></text>
+    <text x="952" y="452" font-size="17" font-weight="bold" fill="#A8431F">≈ 7 min</text>
+  </g>
+  <g id="time-strip" data-pptx-bounds="64 540 1152 90">
+    <text x="64" y="562" font-size="17" font-weight="bold" letter-spacing="2" fill="#5E5A50">45 MINUTES, À L'ÉCHELLE</text>
+    <rect x="64" y="576" width="307" height="36" fill="#1F3A4D"/>
+    <rect x="371" y="576" width="256" height="36" fill="#5E7F6B"/>
+    <rect x="627" y="576" width="282" height="36" fill="#A8431F"/>
+    <rect x="909" y="576" width="179" height="36" fill="#1F3A4D" fill-opacity="0.75"/>
+    <rect x="1088" y="576" width="128" height="36" fill="#CFC5B0"/>
+    <text x="80" y="600" font-size="17" font-weight="bold" fill="#F6F1E7">1 · Cadre</text>
+    <text x="387" y="600" font-size="17" font-weight="bold" fill="#F6F1E7">2 · EHPAD</text>
+    <text x="643" y="600" font-size="17" font-weight="bold" fill="#F6F1E7">3 · Dépression</text>
+    <text x="925" y="600" font-size="17" font-weight="bold" fill="#F6F1E7">4 · Télé</text>
+    <text x="1104" y="600" font-size="17" font-weight="bold" fill="#26302F">Questions</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">02</text>
+  </g>
+</svg>

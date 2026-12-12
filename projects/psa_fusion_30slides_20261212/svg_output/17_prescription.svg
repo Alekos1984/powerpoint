@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 2 · PRESCRIPTION</text>
+    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Six règles pour prescrire un psychotrope</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="banner" data-pptx-bounds="54 162 1172 96">
+    <rect x="64" y="172" width="1152" height="76" fill="#ECE4D2"/>
+    <rect x="64" y="172" width="5" height="76" fill="#5E7F6B"/>
+    <text x="92" y="204" font-size="22" fill="#1F3A4D">Chez le sujet âgé, la pharmacocinétique, la physiologie, la cognition,<tspan x="92" dy="30">les comorbidités et la polymédication changent.</tspan></text>
+  </g>
+  <g id="regle-1" data-pptx-bounds="54 267 334 152">
+    <text x="64" y="294" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">01</text>
+    <text x="64" y="336" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Réfléchir</text>
+    <text x="64" y="372" font-size="22" fill="#26302F">Indication, bénéfice, risque :<tspan x="64" dy="30">prescrire n'est pas un réflexe.</tspan></text>
+  </g>
+  <g id="regle-2" data-pptx-bounds="454 267 324 152">
+    <text x="464" y="294" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">02</text>
+    <text x="464" y="336" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Nettoyer</text>
+    <text x="464" y="372" font-size="22" fill="#26302F">Relire l'ordonnance et retirer<tspan x="464" dy="30">ce qui n'est plus utile.</tspan></text>
+  </g>
+  <g id="regle-3" data-pptx-bounds="854 267 260 152">
+    <text x="864" y="294" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">03</text>
+    <text x="864" y="336" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Simplifier</text>
+    <text x="864" y="372" font-size="22" fill="#26302F">Éviter les associations<tspan x="864" dy="30">de psychotropes.</tspan></text>
+  </g>
+  <g id="regle-4" data-pptx-bounds="54 425 332 152">
+    <text x="64" y="452" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">04</text>
+    <text x="64" y="494" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Commencer bas</text>
+    <text x="64" y="530" font-size="22" fill="#26302F">Start low, go slow : faible<tspan x="64" dy="30">dose, titration lente.</tspan></text>
+  </g>
+  <g id="regle-5" data-pptx-bounds="454 425 324 152">
+    <text x="464" y="452" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">05</text>
+    <text x="464" y="494" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Réévaluer</text>
+    <text x="464" y="530" font-size="22" fill="#26302F">Revoir régulièrement bénéfice,<tspan x="464" dy="30">tolérance et durée.</tspan></text>
+  </g>
+  <g id="regle-6" data-pptx-bounds="854 425 283 152">
+    <text x="864" y="452" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">06</text>
+    <text x="864" y="494" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Patienter</text>
+    <text x="864" y="530" font-size="22" fill="#26302F">Pas d'impatience : l'effet<tspan x="864" dy="30">demande du temps.</tspan></text>
+  </g>
+  <g id="eviter" data-pptx-bounds="54 586 786 52">
+    <use data-icon="tabler-outline/ban" x="64" y="596" width="32" height="32" fill="#A8431F"/>
+    <text x="108" y="620" font-size="22" font-weight="bold" fill="#1F3A4D">À éviter chez le sujet âgé : benzodiazépines, hydroxyzine (Atarax).</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 2 EHPAD et liaison</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">17</text>
+  </g>
+</svg>

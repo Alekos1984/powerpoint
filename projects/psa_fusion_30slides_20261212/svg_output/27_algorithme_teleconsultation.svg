@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 4 · ALGORITHME</text>
+    <text x="64" y="122" font-size="40" font-family="Cambria, serif" fill="#1F3A4D">Téléconsultation ou présentiel : quatre questions</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="q1" data-pptx-bounds="54 170 270 130">
+    <rect x="64" y="180" width="250" height="110" fill="#ECE4D2" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="82" y="210" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">Q1</text>
+    <text x="82" y="242" font-size="22" font-weight="bold" fill="#1F3A4D">Urgence vitale<tspan x="82" dy="28">ou suicidaire ?</tspan></text>
+  </g>
+  <g id="q2" data-pptx-bounds="356 170 270 130">
+    <rect x="366" y="180" width="250" height="110" fill="#ECE4D2" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="384" y="210" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">Q2</text>
+    <text x="384" y="242" font-size="22" font-weight="bold" fill="#1F3A4D">Confusion aiguë<tspan x="384" dy="28">suspectée ?</tspan></text>
+  </g>
+  <g id="q3" data-pptx-bounds="658 170 270 130">
+    <rect x="668" y="180" width="250" height="110" fill="#ECE4D2" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="686" y="210" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">Q3</text>
+    <text x="686" y="242" font-size="22" font-weight="bold" fill="#1F3A4D">Suivi d'un patient<tspan x="686" dy="28">connu ?</tspan></text>
+  </g>
+  <g id="q4" data-pptx-bounds="960 170 270 130">
+    <rect x="970" y="180" width="250" height="110" fill="#ECE4D2" stroke="#1F3A4D" stroke-width="2"/>
+    <text x="988" y="210" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">Q4</text>
+    <text x="988" y="242" font-size="22" font-weight="bold" fill="#1F3A4D">Un soignant relais<tspan x="988" dy="28">est-il présent ?</tspan></text>
+  </g>
+  <g id="o1" data-pptx-bounds="54 366 270 120">
+    <rect x="64" y="376" width="250" height="100" fill="#A8431F"/>
+    <text x="82" y="410" font-size="22" font-weight="bold" fill="#F6F1E7">Oui : appeler le 15<tspan x="82" dy="28">ou les urgences</tspan></text>
+  </g>
+  <g id="o2" data-pptx-bounds="356 366 270 136">
+    <rect x="366" y="376" width="250" height="116" fill="#1F3A4D"/>
+    <text x="384" y="410" font-size="22" font-weight="bold" fill="#F6F1E7">Oui : bilan somatique<tspan x="384" dy="28">et consultation en</tspan><tspan x="384" dy="28">présentiel</tspan></text>
+  </g>
+  <g id="o3a" data-pptx-bounds="658 366 275 116">
+    <rect x="668" y="376" width="250" height="96" fill="#46634F"/>
+    <text x="686" y="410" font-size="22" font-weight="bold" fill="#F6F1E7">Oui : téléconsultation</text>
+  </g>
+  <g id="o3b" data-pptx-bounds="658 482 270 148">
+    <rect x="668" y="492" width="250" height="128" fill="#F6F1E7" stroke="#46634F" stroke-width="2"/>
+    <text x="686" y="526" font-size="22" font-weight="bold" fill="#1F3A4D">Non : présentiel si<tspan x="686" dy="28">possible, sinon</tspan><tspan x="686" dy="28">téléconsultation</tspan><tspan x="686" dy="28">assistée</tspan></text>
+  </g>
+  <g id="o4a" data-pptx-bounds="960 366 270 116">
+    <rect x="970" y="376" width="250" height="96" fill="#A8431F"/>
+    <text x="988" y="410" font-size="22" font-weight="bold" fill="#F6F1E7">Non : organiser<tspan x="988" dy="28">d'abord le relais</tspan></text>
+  </g>
+  <g id="o4b" data-pptx-bounds="960 482 270 120">
+    <rect x="970" y="492" width="250" height="100" fill="#F6F1E7" stroke="#46634F" stroke-width="2"/>
+    <text x="988" y="526" font-size="22" font-weight="bold" fill="#1F3A4D">Oui : lancer la<tspan x="988" dy="28">téléconsultation</tspan></text>
+  </g>
+  <g id="source" data-pptx-bounds="64 638 1152 26">
+    <text x="64" y="654" font-size="14" fill="#5E5A50">Arbre de synthèse pédagogique, pas une recommandation officielle. À valider avant diffusion.</text>
+  </g>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#26302F"/></marker></defs>
+  <line id="arrow-h1" data-pptx-role="decoration" x1="318" y1="235" x2="362" y2="235" stroke="#26302F" stroke-width="2" marker-end="url(#ah)"/>
+  <line id="arrow-v1" data-pptx-role="decoration" x1="189" y1="294" x2="189" y2="372" stroke="#26302F" stroke-width="2" marker-end="url(#ah)"/>
+  <line id="arrow-h2" data-pptx-role="decoration" x1="620" y1="235" x2="664" y2="235" stroke="#26302F" stroke-width="2" marker-end="url(#ah)"/>
+  <line id="arrow-v2" data-pptx-role="decoration" x1="491" y1="294" x2="491" y2="372" stroke="#26302F" stroke-width="2" marker-end="url(#ah)"/>
+  <line id="arrow-h3" data-pptx-role="decoration" x1="922" y1="235" x2="966" y2="235" stroke="#26302F" stroke-width="2" marker-end="url(#ah)"/>
+  <line id="arrow-v3" data-pptx-role="decoration" x1="793" y1="294" x2="793" y2="372" stroke="#26302F" stroke-width="2" marker-end="url(#ah)"/>
+  <line id="arrow-v4" data-pptx-role="decoration" x1="1095" y1="294" x2="1095" y2="372" stroke="#26302F" stroke-width="2" marker-end="url(#ah)"/>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 4 Téléconsultation</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">27</text>
+  </g>
+</svg>

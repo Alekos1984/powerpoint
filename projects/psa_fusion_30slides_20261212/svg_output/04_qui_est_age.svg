@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7"/>
+  <g id="header" data-pptx-bounds="64 52 1152 94">
+    <text x="64" y="72" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">PARTIE 1 · DÉFINITIONS</text>
+    <text x="64" y="122" font-family="Cambria, serif" font-size="40" fill="#1F3A4D">« Âgé » : un seuil qui dépend de qui le fixe</text>
+    <rect x="64" y="140" width="56" height="3" fill="#A8431F"/>
+    <line x1="120" y1="141.5" x2="1216" y2="141.5" stroke="#CFC5B0" stroke-width="1"/>
+  </g>
+  <g id="lead" data-pptx-bounds="64 172 680 84">
+    <text x="64" y="206" font-size="26" fill="#26302F">Pas d'âge unique :<tspan x="64" dy="38" font-weight="bold" fill="#1F3A4D">chaque système fixe son propre seuil.</tspan></text>
+  </g>
+  <g id="age-ruler" data-pptx-bounds="64 290 700 160">
+    <text x="148.5" y="318" font-size="17" font-weight="bold" fill="#5E7F6B">Psychiatrie 60-65 ans</text>
+    <text x="402" y="318" font-size="17" font-weight="bold" fill="#1F3A4D">Gériatrie 75 ans</text>
+    <text x="571" y="318" font-size="17" font-weight="bold" fill="#A8431F">EHPAD 85-90 ans</text>
+    <line x1="64" y1="343" x2="740" y2="343" stroke="#26302F" stroke-width="2"/>
+    <rect x="148.5" y="335" width="84.5" height="16" fill="#5E7F6B"/>
+    <rect x="571" y="335" width="84.5" height="16" fill="#A8431F"/>
+    <circle cx="402" cy="343" r="9" fill="#1F3A4D"/>
+    <circle cx="182.3" cy="343" r="6" fill="#F6F1E7" stroke="#26302F" stroke-width="2"/>
+    <line x1="182.3" y1="351" x2="182.3" y2="414" stroke="#26302F" stroke-width="1"/>
+    <text x="182.3" y="436" font-size="17" font-weight="bold" fill="#26302F">Retraite 62 ans</text>
+    <text x="64" y="378" font-size="14" fill="#5E5A50">55</text>
+    <text x="148.5" y="378" font-size="14" fill="#5E5A50">60</text>
+    <text x="233" y="378" font-size="14" fill="#5E5A50">65</text>
+    <text x="317.5" y="378" font-size="14" fill="#5E5A50">70</text>
+    <text x="402" y="378" font-size="14" fill="#5E5A50">75</text>
+    <text x="486.5" y="378" font-size="14" fill="#5E5A50">80</text>
+    <text x="571" y="378" font-size="14" fill="#5E5A50">85</text>
+    <text x="655.5" y="378" font-size="14" fill="#5E5A50">90</text>
+    <text x="740" y="378" font-size="14" text-anchor="end" fill="#5E5A50">95 ans</text>
+  </g>
+  <g id="oms-panel" data-pptx-bounds="64 470 676 140">
+    <rect x="64" y="470" width="676" height="140" rx="4" fill="#ECE4D2"/>
+    <rect x="64" y="470" width="4" height="140" fill="#1F3A4D"/>
+    <text x="92" y="500" font-size="17" font-weight="bold" letter-spacing="2" fill="#A8431F">DÉFINITION OMS</text>
+    <text x="92" y="534" font-size="22" fill="#26302F">Plus récemment, l'OMS définit la personne âgée comme<tspan x="92" dy="33">une personne ayant <tspan font-weight="bold" fill="#1F3A4D">dépassé l'espérance de vie</tspan></tspan><tspan x="92" dy="33"><tspan font-weight="bold" fill="#1F3A4D">attendue à sa naissance.</tspan></tspan></text>
+  </g>
+  <line id="split-rule" data-pptx-role="decoration" x1="790" y1="180" x2="790" y2="600" stroke="#CFC5B0" stroke-width="1"/>
+  <g id="stat-now" data-pptx-bounds="820 172 396 200">
+    <text x="820" y="250" font-family="Cambria, serif" font-size="72" fill="#A8431F">22,2 %</text>
+    <text x="820" y="284" font-size="17" fill="#26302F">de la population a 65 ans ou plus<tspan x="820" dy="24">au 1er janvier 2026, presque autant</tspan><tspan x="820" dy="24">que les moins de 20 ans (22,5 %).</tspan></text>
+  </g>
+  <g id="stat-2070" data-pptx-bounds="820 392 396 200">
+    <text x="820" y="470" font-family="Cambria, serif" font-size="72" fill="#1F3A4D">+5,8 M</text>
+    <text x="820" y="504" font-size="17" fill="#26302F">de personnes de 65 ans ou plus<tspan x="820" dy="24">d'ici 2070 (projections Insee 2026,</tspan><tspan x="820" dy="24">scénario central).</tspan></text>
+  </g>
+  <g id="source" data-pptx-bounds="64 638 1152 26">
+    <text x="64" y="654" font-size="14" fill="#5E5A50">Sources : Insee, Bilan démographique 2025 (Insee Première n° 2087) et Projections de population 2026 ; seuils d'âge : cours du Dr H. Cohen.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32">
+    <text x="64" y="694" font-size="14" fill="#5E5A50">Psychiatrie du sujet âgé · 1 Cadre</text>
+    <path d="M1164 694A6 6 0 0 1 1170 688M1158 694A12 12 0 0 1 1170 682M1152 694A18 18 0 0 1 1170 676" fill="none" stroke="#A8431F" stroke-width="1.5"/>
+    <text x="1216" y="694" font-size="14" text-anchor="end" fill="#5E5A50">04</text>
+  </g>
+</svg>

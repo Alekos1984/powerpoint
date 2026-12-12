@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="section">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F1E7" />
+  <path id="ring-1" data-pptx-role="decoration" d="M1130 0A150 150 0 0 0 1280 150" fill="none" stroke="#CFC5B0" stroke-width="2" />
+  <path id="ring-2" data-pptx-role="decoration" d="M1055 0A225 225 0 0 0 1280 225" fill="none" stroke="#5E7F6B" stroke-width="2" stroke-opacity="0.6" />
+  <path id="ring-3" data-pptx-role="decoration" d="M980 0A300 300 0 0 0 1280 300" fill="none" stroke="#A8431F" stroke-width="12" />
+  <path id="ring-4" data-pptx-role="decoration" d="M905 0A375 375 0 0 0 1280 375" fill="none" stroke="#CFC5B0" stroke-width="2" />
+  <path id="ring-5" data-pptx-role="decoration" d="M830 0A450 450 0 0 0 1280 450" fill="none" stroke="#5E7F6B" stroke-width="2" stroke-opacity="0.5" />
+  <path id="ring-6" data-pptx-role="decoration" d="M755 0A525 525 0 0 0 1280 525" fill="none" stroke="#CFC5B0" stroke-width="2" />
+  <path id="ring-7" data-pptx-role="decoration" d="M680 0A600 600 0 0 0 1280 600" fill="none" stroke="#5E7F6B" stroke-width="2" stroke-opacity="0.35" />
+  <g id="chapter-title" data-pptx-bounds="78 173 625 299">
+    <text x="88" y="200" font-size="17" font-weight="bold" letter-spacing="3" fill="#A8431F">PARTIE 2 SUR 4</text>
+    <text x="88" y="300" font-size="72" font-family="Cambria, serif" fill="#A8431F">2</text>
+    <rect x="88" y="324" width="56" height="3" fill="#A8431F" />
+    <text x="88" y="384" font-size="48" font-family="Cambria, serif" fill="#1F3A4D">Spécificités en EHPAD<tspan x="88" dy="58">et en liaison</tspan></text>
+  </g>
+  <g id="chapter-questions" data-pptx-bounds="78 488 462 157">
+    <text x="88" y="520" font-size="22"><tspan font-weight="bold" fill="#A8431F">Liaison</tspan><tspan fill="#26302F"> : le psychiatre dans les services</tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#A8431F">EHPAD</tspan><tspan fill="#26302F"> : les chiffres</tspan></tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#A8431F">Concordance</tspan><tspan fill="#26302F"> : le diagnostic est-il fiable ?</tspan></tspan><tspan x="88" dy="36"><tspan font-weight="bold" fill="#A8431F">Agitation</tspan><tspan fill="#26302F"> et règles de prescription</tspan></tspan></text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32" fill="#5E5A50" font-size="14">
+    <text x="64" y="694">Psychiatrie du sujet âgé</text>
+    <text x="1216" y="694" text-anchor="end">11</text>
+  </g>
+</svg>

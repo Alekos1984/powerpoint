@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, sans-serif" data-pptx-page-role="ending">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F3A4D" />
+  <path id="ring-1" data-pptx-role="decoration" d="M1130 720A150 150 0 0 1 1280 570" fill="none" stroke="#F6F1E7" stroke-width="2" stroke-opacity="0.35" />
+  <path id="ring-2" data-pptx-role="decoration" d="M1055 720A225 225 0 0 1 1280 495" fill="none" stroke="#A9C4B2" stroke-width="2" stroke-opacity="0.6" />
+  <path id="ring-3" data-pptx-role="decoration" d="M980 720A300 300 0 0 1 1280 420" fill="none" stroke="#C2653F" stroke-width="12" />
+  <path id="ring-4" data-pptx-role="decoration" d="M905 720A375 375 0 0 1 1280 345" fill="none" stroke="#F6F1E7" stroke-width="2" stroke-opacity="0.3" />
+  <path id="ring-5" data-pptx-role="decoration" d="M830 720A450 450 0 0 1 1280 270" fill="none" stroke="#A9C4B2" stroke-width="2" stroke-opacity="0.5" />
+  <path id="ring-6" data-pptx-role="decoration" d="M755 720A525 525 0 0 1 1280 195" fill="none" stroke="#F6F1E7" stroke-width="2" stroke-opacity="0.22" />
+  <path id="ring-7" data-pptx-role="decoration" d="M680 720A600 600 0 0 1 1280 120" fill="none" stroke="#A9C4B2" stroke-width="2" stroke-opacity="0.35" />
+  <g id="header" data-pptx-bounds="88 75 576 98">
+    <text x="88" y="92" font-size="17" font-weight="bold" letter-spacing="3" fill="#E8A07F">POUR CONCLURE</text>
+    <text x="88" y="150" font-size="40" font-family="Cambria, serif" fill="#F6F1E7">Cinq messages à emporter</text>
+    <rect x="88" y="170" width="56" height="3" fill="#E8A07F" />
+  </g>
+  <g id="message-1" data-pptx-bounds="78 212 862 56" font-family="Cambria, serif" font-size="28">
+    <text x="88" y="250" fill="#E8A07F">1</text>
+    <text x="140" y="250" fill="#F6F1E7">Le trouble se cache : détecter est une mission.</text>
+  </g>
+  <g id="message-2" data-pptx-bounds="78 296 811 56" font-family="Cambria, serif" font-size="28">
+    <text x="88" y="334" fill="#E8A07F">2</text>
+    <text x="140" y="334" fill="#F6F1E7">L'institution change l'échelle des troubles.</text>
+  </g>
+  <g id="message-3" data-pptx-bounds="78 380 509 56" font-family="Cambria, serif" font-size="28">
+    <text x="88" y="418" fill="#E8A07F">3</text>
+    <text x="140" y="418" fill="#F6F1E7">Penser dépression d'abord.</text>
+  </g>
+  <g id="message-4" data-pptx-bounds="78 464 878 56" font-family="Cambria, serif" font-size="28">
+    <text x="88" y="502" fill="#E8A07F">4</text>
+    <text x="140" y="502" fill="#F6F1E7">Le risque suicidaire est élevé chez l'homme âgé.</text>
+  </g>
+  <g id="message-5" data-pptx-bounds="78 548 727 92" font-family="Cambria, serif" font-size="28">
+    <text x="88" y="586" fill="#E8A07F">5</text>
+    <text x="140" y="586" fill="#F6F1E7">Prescrire peu, réévaluer, téléconsulter<tspan x="140" dy="36">avec un relais.</tspan></text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 672 1152 32" fill="#D8D2C2" font-size="14">
+    <text x="64" y="694">Psychiatrie du sujet âgé</text>
+    <text x="1216" y="694" text-anchor="end">29</text>
+  </g>
+</svg>
