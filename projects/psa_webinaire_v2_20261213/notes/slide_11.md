@@ -1,0 +1,1 @@
+Deuxième partie : les spécificités en EHPAD. Nous commencerons par la liaison, le psychiatre du sujet âgé à l'hôpital général, puis les chiffres de l'EHPAD, à comparer avec la population générale, la thèse de concordance diagnostique et enfin les règles de prescription.

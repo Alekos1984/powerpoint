@@ -1,0 +1,1 @@
+Les masques dépressifs du sujet âgé sont au nombre de huit : hostile, délirante, hypocondriaque, démentielle, la pseudo-démence, somatique, confusionnelle, anxieuse et conative. Pas besoin d'un patient qui dit être triste. Le message à retenir : les masques vont dans les deux sens, une démence peut ressembler à une dépression et inversement. Penser à la dépression d'abord.

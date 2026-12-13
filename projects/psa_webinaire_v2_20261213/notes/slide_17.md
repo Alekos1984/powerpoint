@@ -1,0 +1,1 @@
+Troisième partie, le cœur clinique : la dépression du sujet âgé. Fréquente, masquée, dangereuse, mais accessible au traitement. Nous verrons l'épidémiologie, les masques, les diagnostics différentiels, le suicide, puis le traitement.

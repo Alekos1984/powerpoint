@@ -1,0 +1,1 @@
+Bonjour à toutes et à tous, et bienvenue à ce webinaire du 17 décembre 2026. Nous allons parler de psychiatrie du sujet âgé : ce qu'elle est, ses spécificités en EHPAD et en liaison, la dépression de la personne âgée, puis la téléconsultation. Le fil conducteur tient en une phrase : chez le sujet âgé, le trouble psychiatrique se cache, et le repérer est déjà un soin.

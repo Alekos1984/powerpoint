@@ -1,0 +1,1 @@
+Cette dernière page regroupe les sources : Insee, Santé publique France, DREES, HAS, ARS Pays de la Loire, CHU de Toulouse, Vidal, puis les études citées, et le cours de la docteure Hannah Cohen, gérontopsychiatre, dont ce support s'inspire. Chaque chiffre est daté et sourcé, et les algorithmes sont des synthèses pédagogiques à valider avant diffusion.

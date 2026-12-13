@@ -1,0 +1,1 @@
+Quatrième et dernière partie : la téléconsultation du sujet âgé. Un outil pour rapprocher la gérontopsychiatrie des lieux de vie. Nous verrons le cadre et les indications, un algorithme de décision, puis les conditions de réussite.

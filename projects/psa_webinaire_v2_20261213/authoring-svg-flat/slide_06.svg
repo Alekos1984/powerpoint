@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Calibri, &quot;Microsoft YaHei&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#F4F7FA" />
+<g id="shape-6" data-pptx-object="group" data-pptx-frame="62.4 57.55 1153.6 92.05" data-pptx-source-ref="slide:6">
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="63.32 57.55 265.36 26.18" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 63.32 57.55 L 328.68 57.55 L 328.68 83.73 L 63.32 83.73 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.32" y="72.06" text-anchor="start" xml:space="preserve" font-size="17.07" fill="#D63F1F" font-weight="bold" letter-spacing="2"><tspan>PARTIE 1 · ÉPIDÉMIOLOGIE</tspan></text>
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="62.4 88 881.51 61.6" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 62.4 88 L 943.91 88 L 943.91 149.6 L 62.4 149.6 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="62.4" y="122" text-anchor="start" xml:space="preserve" font-size="40" fill="#0B2545" font-weight="bold">Sujet âgé : peu d'EDC, beaucoup de symptômes</text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="64 140 56 3" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 64 140 L 120 140 L 120 143 L 64 143 Z" fill="#D63F1F" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="120 141.5 1096 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 120 141.5 L 1216 141.5" data-pptx-part="geometry" fill="none" stroke-width="1" stroke="#C5D1DC" />
+
+</g>
+</g>
+
+
+
+
+
+
+  <g id="legende-formes" data-pptx-bounds="556 156 304 24">
+    <rect x="560" y="160" width="16" height="16" fill="#8D9BAA"/>
+    <rect x="840" y="160" width="16" height="16" fill="#D63F1F"/>
+  </g>
+  <g id="legende" data-pptx-bounds="580 153 363 30">
+    <text x="584" y="174" font-size="17" fill="#1B2B3A">Population générale (adultes)</text>
+    <text x="864" y="174" font-size="17" font-weight="bold" fill="#1B2B3A">Sujet âgé</text>
+  </g>
+  <g id="ligne-1-formes" data-pptx-bounds="60 200 1160 72">
+    <rect x="430" y="204" width="62.400000000000006" height="18" fill="#8D9BAA"/>
+    <rect x="430" y="228" width="64.80000000000001" height="18" fill="#D63F1F"/>
+    <line x1="64" y1="268" x2="1216" y2="268" stroke="#C5D1DC" stroke-width="1"/>
+  </g>
+  <g id="ligne-1" data-pptx-bounds="60 196 1160 58">
+    <text x="64" y="222" font-size="22" font-weight="bold" fill="#0B2545">Épisode dépressif caractérisé</text>
+    <text x="64" y="246" font-size="14" fill="#52616F">critères diagnostiques (OMS 2023)</text>
+    <text x="500.4" y="219" font-size="17" font-weight="bold" fill="#1B2B3A">5,2 %</text>
+    <text x="502.8" y="243" font-size="17" font-weight="bold" fill="#D63F1F">5,4 %</text>
+    <text x="1216" y="236" font-size="28" font-weight="bold" text-anchor="end" fill="#0B2545">≈</text>
+  </g>
+  <g id="ligne-2-formes" data-pptx-bounds="60 288 1160 72">
+    <rect x="430" y="292" width="154.8" height="18" fill="#8D9BAA"/>
+    <rect x="430" y="316" width="380.4" height="18" fill="#D63F1F"/>
+    <line x1="64" y1="356" x2="1216" y2="356" stroke="#C5D1DC" stroke-width="1"/>
+  </g>
+  <g id="ligne-2" data-pptx-bounds="60 284 1160 58">
+    <text x="64" y="310" font-size="22" font-weight="bold" fill="#0B2545">Symptômes dépressifs</text>
+    <text x="64" y="334" font-size="14" fill="#52616F">échelles de symptômes ; 17 % dans les pays riches</text>
+    <text x="592.8" y="307" font-size="17" font-weight="bold" fill="#1B2B3A">12,9 %</text>
+    <text x="818.4" y="331" font-size="17" font-weight="bold" fill="#D63F1F">31,7 %</text>
+    <text x="1216" y="324" font-size="28" font-weight="bold" text-anchor="end" fill="#D63F1F">×2,5</text>
+  </g>
+  <g id="ligne-3-formes" data-pptx-bounds="60 376 1160 72">
+    <rect x="430" y="380" width="87.6" height="18" fill="#8D9BAA"/>
+    <rect x="430" y="404" width="336.0" height="18" fill="#D63F1F"/>
+    <line x1="64" y1="444" x2="1216" y2="444" stroke="#C5D1DC" stroke-width="1"/>
+  </g>
+  <g id="ligne-3" data-pptx-bounds="60 372 1160 58">
+    <text x="64" y="398" font-size="22" font-weight="bold" fill="#0B2545">Anxiété</text>
+    <text x="64" y="422" font-size="14" fill="#52616F">troubles (adultes) / symptômes (sujet âgé)</text>
+    <text x="525.6" y="395" font-size="17" font-weight="bold" fill="#1B2B3A">7,3 %</text>
+    <text x="774.0" y="419" font-size="17" font-weight="bold" fill="#D63F1F">28,0 %</text>
+    <text x="1216" y="412" font-size="28" font-weight="bold" text-anchor="end" fill="#D63F1F">×4</text>
+  </g>
+  <g id="ligne-4-formes" data-pptx-bounds="60 464 1160 72">
+    <rect x="430" y="468" width="4.800000000000001" height="18" fill="#8D9BAA"/>
+    <rect x="430" y="492" width="68.4" height="18" fill="#D63F1F"/>
+    <line x1="64" y1="532" x2="1216" y2="532" stroke="#C5D1DC" stroke-width="1"/>
+  </g>
+  <g id="ligne-4" data-pptx-bounds="60 460 1160 58">
+    <text x="64" y="486" font-size="22" font-weight="bold" fill="#0B2545">Psychose</text>
+    <text x="64" y="510" font-size="14" fill="#52616F">schizophrénie (adultes) / symptômes psychotiques</text>
+    <text x="442.8" y="483" font-size="17" font-weight="bold" fill="#1B2B3A">0,4 %</text>
+    <text x="506.4" y="507" font-size="17" font-weight="bold" fill="#D63F1F">5,7 %</text>
+    <text x="1216" y="500" font-size="28" font-weight="bold" text-anchor="end" fill="#D63F1F">×14</text>
+  </g>
+  <g id="ligne-5-formes" data-pptx-bounds="426 552 37 50">
+    <rect x="430" y="556" width="28.799999999999997" height="18" fill="#8D9BAA"/>
+    <rect x="430" y="580" width="6.0" height="18" fill="#D63F1F"/>
+  </g>
+  <g id="ligne-5" data-pptx-bounds="60 548 1160 58">
+    <text x="64" y="574" font-size="22" font-weight="bold" fill="#0B2545">Trouble bipolaire</text>
+    <text x="64" y="598" font-size="14" fill="#52616F">spectre, vie entière / trouble actuel</text>
+    <text x="466.8" y="571" font-size="17" font-weight="bold" fill="#1B2B3A">2,4 %</text>
+    <text x="444.0" y="595" font-size="17" font-weight="bold" fill="#D63F1F">0,5 %</text>
+    <text x="1216" y="588" font-size="28" font-weight="bold" text-anchor="end" fill="#0B2545">÷5</text>
+  </g>
+  <g id="sources-06" data-pptx-bounds="60 636 1116 26">
+    <text x="64" y="654" font-size="14" fill="#52616F">OMS 2023 ; Lim 2018 (68 études) ; Zenebe 2021 (42 études) ; Baxter 2013 ; méta-analyse 2025 (PubMed 40061394) ; Saha 2005 ; PubMed 9695039 ; Merikangas 2011 ; Volkert 2013.</text>
+  </g>
+<g id="shape-40" data-pptx-object="group" data-pptx-frame="63.44 676 1153.12 27.66" data-pptx-source-ref="slide:40">
+<g id="shape-37" data-pptx-object="shape" data-pptx-frame="63.44 682.1 201.05 21.56" data-pptx-prst="rect" data-pptx-source-ref="slide:37" data-pptx-semantic-object="shape">
+<path d="M 63.44 682.1 L 264.49 682.1 L 264.49 703.66 L 63.44 703.66 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.44" y="694" text-anchor="start" xml:space="preserve" font-size="14" fill="#52616F">Psychiatrie du sujet âgé · 1 Cadre</text>
+</g>
+<g id="shape-38" data-pptx-object="shape" data-pptx-frame="1152 676 18 18" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:38" data-pptx-semantic-object="shape">
+<path d="M 1164 694 C 1164 690.69 1166.69 688 1170 688 M 1158 694 C 1158 687.37 1163.37 682 1170 682 M 1152 694 C 1152 684.06 1160.06 676 1170 676" data-pptx-part="geometry" fill="none" stroke-width="1.50005" stroke="#D63F1F" />
+
+</g>
+<g id="shape-39" data-pptx-object="shape" data-pptx-frame="1200.4 682.1 16.16 21.56" data-pptx-prst="rect" data-pptx-source-ref="slide:39" data-pptx-semantic-object="shape">
+<path d="M 1200.4 682.1 L 1216.56 682.1 L 1216.56 703.66 L 1200.4 703.66 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1216.56" y="694" text-anchor="end" xml:space="preserve" font-size="14" fill="#52616F">06</text>
+</g>
+</g></svg>

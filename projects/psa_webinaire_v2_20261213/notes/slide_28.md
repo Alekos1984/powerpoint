@@ -1,0 +1,1 @@
+Cinq messages à emporter. Un : le trouble se cache, détecter est une mission. Deux : l'institution change l'échelle des troubles. Trois : penser dépression d'abord. Quatre : le risque suicidaire est élevé chez l'homme âgé, 37 pour 100 000 chez les 65 ans et plus. Cinq : prescrire peu, réévaluer, et téléconsulter avec un relais. Merci, je prends vos questions.

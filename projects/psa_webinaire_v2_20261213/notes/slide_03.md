@@ -1,0 +1,1 @@
+Première partie : qu'est-ce que la psychiatrie du sujet âgé ? Trois questions nous guident. Qui est âgé ? À quoi sert la spécialité ? Et que doit faire concrètement le psychiatre ? Nous y répondrons avec des chiffres récents, tous datés et sourcés, qui sont aussi à retrouver en fin de présentation.

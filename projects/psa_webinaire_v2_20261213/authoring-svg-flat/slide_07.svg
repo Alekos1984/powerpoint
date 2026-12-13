@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Calibri, &quot;Microsoft YaHei&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#F4F7FA" />
+<g id="shape-6" data-pptx-object="group" data-pptx-frame="62.4 57.55 1153.6 92.05" data-pptx-source-ref="slide:6">
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="63.32 57.55 310.14 26.18" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 63.32 57.55 L 373.46 57.55 L 373.46 83.73 L 63.32 83.73 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.32" y="72.06" text-anchor="start" xml:space="preserve" font-size="17.07" fill="#D63F1F" font-weight="bold" letter-spacing="2"><tspan>PARTIE 1 · LES TROIS MISSIONS</tspan></text>
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="62.4 88 801.51 61.6" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 62.4 88 L 863.91 88 L 863.91 149.6 L 62.4 149.6 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="62.4" y="122" text-anchor="start" xml:space="preserve" font-size="40" fill="#0B2545" font-weight="bold">Trois missions pour le psychiatre du sujet âgé</text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="64 140 56 3" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 64 140 L 120 140 L 120 143 L 64 143 Z" fill="#D63F1F" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="120 141.5 1096 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 120 141.5 L 1216 141.5" data-pptx-part="geometry" fill="none" stroke-width="1" stroke="#C5D1DC" />
+
+</g>
+</g>
+<g id="shape-12" data-pptx-object="group" data-pptx-frame="62 238.8 255.63 351.38" data-pptx-source-ref="slide:12">
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="62 238.8 42.68 110" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 62 238.8 L 104.68 238.8 L 104.68 348.8 L 62 348.8 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="62" y="300" text-anchor="start" xml:space="preserve" font-size="72" fill="#D63F1F" font-weight="bold">1</text>
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="64 322 56 3" data-pptx-prst="rect" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 64 322 L 120 322 L 120 325 L 64 325 Z" fill="#D63F1F" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="62.4 348 157.26 61.6" data-pptx-prst="rect" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 62.4 348 L 219.66 348 L 219.66 409.6 L 62.4 409.6 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="62.4" y="382" text-anchor="start" xml:space="preserve" font-size="40" fill="#0B2545" font-weight="bold">Détecter</text>
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="63.12 411.3 223.18 64.88" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 63.12 411.3 L 286.3 411.3 L 286.3 476.18 L 63.12 476.18 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.12" y="430" text-anchor="start" xml:space="preserve" font-size="22" fill="#0B2545" font-weight="bold" data-pptx-text-model="lines" data-paragraph-line-height="26.4"><tspan><tspan>Détecter les pathologies</tspan></tspan><tspan data-paragraph-line-break="1">psychiatriques de novo</tspan></text>
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="63.12 494.3 254.51 95.88" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 63.12 494.3 L 317.63 494.3 L 317.63 590.18 L 63.12 590.18 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.12" y="513" text-anchor="start" xml:space="preserve" font-size="22" fill="#1B2B3A" data-pptx-text-model="lines" data-paragraph-line-height="26.4"><tspan><tspan>Un trouble qui débute après</tspan></tspan><tspan data-paragraph-line-break="1">65 ans, caché derrière une</tspan><tspan data-paragraph-line-break="1">plainte atypique.</tspan></text>
+</g>
+</g>
+<g id="shape-18" data-pptx-object="group" data-pptx-frame="462 238.8 256.64 351.38" data-pptx-source-ref="slide:18">
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="462 238.8 42.68 110" data-pptx-prst="rect" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 462 238.8 L 504.68 238.8 L 504.68 348.8 L 462 348.8 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="462" y="300" text-anchor="start" xml:space="preserve" font-size="72" fill="#D63F1F" font-weight="bold">2</text>
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="464 322 56 3" data-pptx-prst="rect" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 464 322 L 520 322 L 520 325 L 464 325 Z" fill="#D63F1F" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="462.4 348 245.87 61.6" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 462.4 348 L 708.27 348 L 708.27 409.6 L 462.4 409.6 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="462.4" y="382" text-anchor="start" xml:space="preserve" font-size="40" fill="#0B2545" font-weight="bold">Accompagner</text>
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="463.12 411.3 255.52 64.88" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 463.12 411.3 L 718.64 411.3 L 718.64 476.18 L 463.12 476.18 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="463.12" y="430" text-anchor="start" xml:space="preserve" font-size="22" fill="#0B2545" font-weight="bold" data-pptx-text-model="lines" data-paragraph-line-height="26.4"><tspan><tspan>Traiter les pathologies</tspan></tspan><tspan data-paragraph-line-break="1">psychiatriques vieillissantes</tspan></text>
+</g>
+<g id="shape-17" data-pptx-object="shape" data-pptx-frame="463.12 494.3 235.07 95.88" data-pptx-prst="rect" data-pptx-source-ref="slide:17" data-pptx-semantic-object="shape">
+<path d="M 463.12 494.3 L 698.19 494.3 L 698.19 590.18 L 463.12 590.18 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="463.12" y="513" text-anchor="start" xml:space="preserve" font-size="22" fill="#1B2B3A" data-pptx-text-model="lines" data-paragraph-line-height="26.4"><tspan><tspan>Schizophrénie, bipolarité :</tspan></tspan><tspan data-paragraph-line-break="1">le traitement se réadapte</tspan><tspan data-paragraph-line-break="1">à chaque âge.</tspan></text>
+</g>
+</g>
+<g id="shape-24" data-pptx-object="group" data-pptx-frame="862 238.8 292.82 382.38" data-pptx-source-ref="slide:24">
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="862 238.8 42.68 110" data-pptx-prst="rect" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 862 238.8 L 904.68 238.8 L 904.68 348.8 L 862 348.8 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="862" y="300" text-anchor="start" xml:space="preserve" font-size="72" fill="#D63F1F" font-weight="bold">3</text>
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="864 322 56 3" data-pptx-prst="rect" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 864 322 L 920 322 L 920 325 L 864 325 Z" fill="#D63F1F" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="862.4 348 137.4 61.6" data-pptx-prst="rect" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 862.4 348 L 999.8 348 L 999.8 409.6 L 862.4 409.6 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="862.4" y="382" text-anchor="start" xml:space="preserve" font-size="40" fill="#0B2545" font-weight="bold">Apaiser</text>
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="863.12 411.3 291.7 95.88" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 863.12 411.3 L 1154.82 411.3 L 1154.82 507.18 L 863.12 507.18 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="863.12" y="430" text-anchor="start" xml:space="preserve" font-size="22" fill="#0B2545" font-weight="bold" data-pptx-text-model="lines" data-paragraph-line-height="26.4"><tspan><tspan>Traiter les symptômes</tspan></tspan><tspan data-paragraph-line-break="1">psycho-comportementaux de la</tspan><tspan data-paragraph-line-break="1">démence (SPCD)</tspan></text>
+</g>
+<g id="shape-23" data-pptx-object="shape" data-pptx-frame="863.12 525.3 233.95 95.88" data-pptx-prst="rect" data-pptx-source-ref="slide:23" data-pptx-semantic-object="shape">
+<path d="M 863.12 525.3 L 1097.07 525.3 L 1097.07 621.18 L 863.12 621.18 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="863.12" y="544" text-anchor="start" xml:space="preserve" font-size="22" fill="#1B2B3A" data-pptx-text-model="lines" data-paragraph-line-height="26.4"><tspan><tspan>Agitation, délire, apathie :</tspan></tspan><tspan data-paragraph-line-break="1">chaque démence a ses</tspan><tspan data-paragraph-line-break="1">symptômes dominants.</tspan></text>
+</g>
+</g>
+<g id="shape-25" data-pptx-object="shape" data-pptx-frame="440 200 1 400" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:25" data-pptx-semantic-object="shape">
+<path d="M 440 200 L 440 600" data-pptx-part="geometry" fill="none" stroke-width="1" stroke="#C5D1DC" />
+
+</g>
+<g id="shape-26" data-pptx-object="shape" data-pptx-frame="840 200 1 400" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:26" data-pptx-semantic-object="shape">
+<path d="M 840 200 L 840 600" data-pptx-part="geometry" fill="none" stroke-width="1" stroke="#C5D1DC" />
+
+</g>
+<g id="shape-30" data-pptx-object="group" data-pptx-frame="63.44 676 1153.12 27.66" data-pptx-source-ref="slide:30">
+<g id="shape-27" data-pptx-object="shape" data-pptx-frame="63.44 682.1 201.05 21.56" data-pptx-prst="rect" data-pptx-source-ref="slide:27" data-pptx-semantic-object="shape">
+<path d="M 63.44 682.1 L 264.49 682.1 L 264.49 703.66 L 63.44 703.66 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.44" y="694" text-anchor="start" xml:space="preserve" font-size="14" fill="#52616F">Psychiatrie du sujet âgé · 1 Cadre</text>
+</g>
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="1152 676 18 18" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 1164 694 C 1164 690.69 1166.69 688 1170 688 M 1158 694 C 1158 687.37 1163.37 682 1170 682 M 1152 694 C 1152 684.06 1160.06 676 1170 676" data-pptx-part="geometry" fill="none" stroke-width="1.50005" stroke="#D63F1F" />
+
+</g>
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="1200.4 682.1 16.16 21.56" data-pptx-prst="rect" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 1200.4 682.1 L 1216.56 682.1 L 1216.56 703.66 L 1200.4 703.66 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1216.56" y="694" text-anchor="end" xml:space="preserve" font-size="14" fill="#52616F">07</text>
+</g>
+</g></svg>
